@@ -2,7 +2,7 @@
 
 // Increase this version whenever a deployed asset or either trip dataset changes.
 const CACHE_PREFIX = 'japan-winter-trip-';
-const CACHE_NAME = `${CACHE_PREFIX}v6`;
+const CACHE_NAME = `${CACHE_PREFIX}v7`;
 const ASSETS = [
   './index.html',
   './styles.css',
