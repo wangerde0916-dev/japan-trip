@@ -641,14 +641,14 @@ window.TRIP_DATA = {
       "weekday": "周五",
       "city": "大阪",
       "stay": "大阪难波一带青旅",
-      "theme": "大阪一整天 · 潮牌扫街（或 USJ）",
+      "theme": "大阪一整天 · 潮牌扫街 · 逛吃",
       "items": [
         {
           "time": "上午",
           "type": "sight",
           "title": "大阪城公园 & 通天阁 / 新世界",
           "titleJa": "大阪城 / 通天閣",
-          "note": "备选方案：把今天整天留给 USJ 日本环球影城（门票 + 快速通约 ¥9,000–25,000，需提前网上订票）",
+          "note": "冬天人相对少，不想逛公园也可睡懒觉后直接从橘子街开始",
           "mapQuery": "Osaka Castle Park",
           "costJPY": [
             0,
@@ -661,7 +661,7 @@ window.TRIP_DATA = {
           "type": "sight",
           "title": "南堀江橘子街 & 美国村潮牌扫街",
           "titleJa": "オレンジストリート / アメリカ村",
-          "note": "Supreme、Human Made、BAPE、Stüssy 及中古买手店高度集中，常能捡漏东京断码款；随身带护照办免税",
+          "note": "Supreme、Human Made、BAPE、Stüssy 及 Kindal / Ragtag / 2nd STREET 中古买手店高度集中，常能捡漏东京断码款；随身带护照办免税",
           "mapQuery": "Orange Street Horie Osaka",
           "costJPY": [
             0,
@@ -672,9 +672,9 @@ window.TRIP_DATA = {
         {
           "time": "傍晚",
           "type": "sight",
-          "title": "心斋桥 & 道顿堀逛街补货",
-          "titleJa": "心斎橋 / 道頓堀",
-          "note": "顺便买药妆和伴手礼，比在东京开头买少扛 6 天行李",
+          "title": "心斋桥 & 梅田 / 道顿堀逛街补货",
+          "titleJa": "心斎橋 / 梅田",
+          "note": "心斋桥 PARCO、大丸或梅田百货买药妆和伴手礼，比在东京开头买少扛 6 天行李",
           "mapQuery": "Shinsaibashi-suji Shopping Street",
           "costJPY": [
             0,
@@ -697,8 +697,8 @@ window.TRIP_DATA = {
         }
       ],
       "tips": [
-        "如果决定去 USJ 环球影城，当天一早直奔园区即可，橘子街潮牌可挪到 D11 上午简逛",
-        "逛潮牌和药妆记得带护照原件，满 ¥5,500 大多数买手店可现场免税"
+        "逛潮牌和药妆记得带护照原件，满 ¥5,500 大多数买手店与百货可现场免税",
+        "想出城换口味的话，上午也可坐电车 30 分钟去神户吃神户牛、逛北野异人馆，下午回难波逛橘子街"
       ],
       "cityKey": "osaka"
     },
@@ -1044,7 +1044,7 @@ window.TRIP_DATA = {
         20000
       ]
     },
-    "note": "合计约 ¥172,000–250,000/人（如 D10 去 USJ 环球影城，门票与快速通另计）。雪祭期间札幌住宿会明显变贵。JR Pass 全国券对这条路线不划算，按段买票即可。"
+    "note": "合计约 ¥172,000–250,000/人。雪祭期间札幌住宿会明显变贵。JR Pass 全国券对这条路线不划算，按段买票即可。"
   },
   "checklist": [
     {
@@ -2994,14 +2994,14 @@ window.TRIP_DATA_PLUS = {
       "weekday": "周五",
       "city": "大阪",
       "stay": "难波一带酒店（双人房 ¥14,000–20,000/晚）",
-      "theme": "大阪一整天 · 潮牌扫街（或 USJ）",
+      "theme": "大阪一整天 · 潮牌扫街 · 逛吃",
       "items": [
         {
           "time": "上午",
           "type": "sight",
           "title": "大阪城公园 & 通天阁 / 新世界",
           "titleJa": "大阪城 / 通天閣",
-          "note": "备选方案：把今天整天留给 USJ 日本环球影城（门票 + 快速通约 ¥9,000–25,000，需提前网上订票）",
+          "note": "冬天人相对少，不想逛公园也可睡懒觉后直接从橘子街开始",
           "mapQuery": "Osaka Castle Park",
           "costJPY": [
             0,
@@ -3014,7 +3014,7 @@ window.TRIP_DATA_PLUS = {
           "type": "sight",
           "title": "南堀江橘子街 & 美国村潮牌扫街",
           "titleJa": "オレンジストリート / アメリカ村",
-          "note": "Supreme、Human Made、BAPE、Stüssy 及中古买手店高度集中，常能捡漏东京断码款；随身带护照办免税",
+          "note": "Supreme、Human Made、BAPE、Stüssy 及 Kindal / Ragtag / 2nd STREET 中古买手店高度集中，常能捡漏东京断码款；随身带护照办免税",
           "mapQuery": "Orange Street Horie Osaka",
           "costJPY": [
             0,
@@ -3025,9 +3025,9 @@ window.TRIP_DATA_PLUS = {
         {
           "time": "傍晚",
           "type": "sight",
-          "title": "心斋桥 & 道顿堀逛街补货",
-          "titleJa": "心斎橋 / 道頓堀",
-          "note": "顺便买药妆和伴手礼，比在东京开头买少扛 6 天行李",
+          "title": "心斋桥 & 梅田 / 道顿堀逛街补货",
+          "titleJa": "心斎橋 / 梅田",
+          "note": "心斋桥 PARCO、大丸或梅田百货买药妆和伴手礼，比在东京开头买少扛 6 天行李",
           "mapQuery": "Shinsaibashi-suji Shopping Street",
           "costJPY": [
             0,
@@ -3050,8 +3050,8 @@ window.TRIP_DATA_PLUS = {
         }
       ],
       "tips": [
-        "如果决定去 USJ 环球影城，当天一早直奔园区即可，橘子街潮牌可挪到 D11 上午简逛",
-        "逛潮牌和药妆记得带护照原件，满 ¥5,500 大多数买手店可现场免税"
+        "逛潮牌和药妆记得带护照原件，满 ¥5,500 大多数买手店与百货可现场免税",
+        "想出城换口味的话，上午也可坐电车 30 分钟去神户吃神户牛、逛北野异人馆，下午回难波逛橘子街"
       ],
       "cityKey": "osaka"
     },
@@ -3400,7 +3400,7 @@ window.TRIP_DATA_PLUS = {
         40000
       ]
     },
-    "note": "合计约 ¥276,000–421,000/人（如 D10 去 USJ 环球影城，门票与快速通另计），平均每天约 2–3 万日元。2 个温泉旅馆和雪祭期间的札幌是住宿大头；1 人出行酒店费用约 ×1.6。"
+    "note": "合计约 ¥276,000–421,000/人，平均每天约 2–3 万日元。2 个温泉旅馆和雪祭期间的札幌是住宿大头；1 人出行酒店费用约 ×1.6。"
   },
   "checklist": [
     {
@@ -5548,14 +5548,14 @@ window.TRIP_DATA_LUX = {
       "weekday": "周五",
       "city": "大阪",
       "stay": "梅田五星酒店（华尔道夫 / 大阪站酒店，双人房 ¥80,000–140,000/晚）",
-      "theme": "大阪一整天 · 潮牌扫街（或 USJ）",
+      "theme": "大阪一整天 · 潮牌扫街 · 逛吃",
       "items": [
         {
           "time": "上午",
           "type": "sight",
           "title": "大阪城公园 & 通天阁 / 新世界",
           "titleJa": "大阪城 / 通天閣",
-          "note": "备选方案：把今天整天留给 USJ 日本环球影城（门票 + 快速通约 ¥9,000–25,000，需提前网上订票）",
+          "note": "冬天人相对少，不想逛公园也可睡懒觉后直接从橘子街开始",
           "mapQuery": "Osaka Castle Park",
           "costJPY": [
             0,
@@ -5568,7 +5568,7 @@ window.TRIP_DATA_LUX = {
           "type": "sight",
           "title": "南堀江橘子街 & 美国村潮牌扫街",
           "titleJa": "オレンジストリート / アメリカ村",
-          "note": "Supreme、Human Made、BAPE、Stüssy 及中古买手店高度集中，常能捡漏东京断码款；随身带护照办免税",
+          "note": "Supreme、Human Made、BAPE、Stüssy 及 Kindal / Ragtag / 2nd STREET 中古买手店高度集中，常能捡漏东京断码款；随身带护照办免税",
           "mapQuery": "Orange Street Horie Osaka",
           "costJPY": [
             0,
@@ -5579,9 +5579,9 @@ window.TRIP_DATA_LUX = {
         {
           "time": "傍晚",
           "type": "sight",
-          "title": "心斋桥 & 道顿堀逛街补货",
-          "titleJa": "心斎橋 / 道頓堀",
-          "note": "顺便买药妆和伴手礼，比在东京开头买少扛 6 天行李",
+          "title": "心斋桥 & 梅田 / 道顿堀逛街补货",
+          "titleJa": "心斎橋 / 梅田",
+          "note": "心斋桥 PARCO、大丸或梅田百货买药妆和伴手礼，比在东京开头买少扛 6 天行李",
           "mapQuery": "Shinsaibashi-suji Shopping Street",
           "costJPY": [
             0,
@@ -5603,8 +5603,8 @@ window.TRIP_DATA_LUX = {
         }
       ],
       "tips": [
-        "如果决定去 USJ 环球影城，当天一早直奔园区即可，橘子街潮牌可挪到 D11 上午简逛",
-        "逛潮牌和药妆记得带护照原件，满 ¥5,500 大多数买手店可现场免税"
+        "逛潮牌和药妆记得带护照原件，满 ¥5,500 大多数买手店与百货可现场免税",
+        "想出城换口味的话，上午也可坐电车 30 分钟去神户吃神户牛、逛北野异人馆，下午回难波逛橘子街"
       ],
       "cityKey": "osaka"
     },
