@@ -78,10 +78,12 @@
       if (Number.isFinite(saved.cnyRate) && saved.cnyRate >= 0.01 && saved.cnyRate <= 100000) defaults.cnyRate = saved.cnyRate;
       if (['usd', 'cny', 'both'].includes(saved.currencyDisplay)) defaults.currencyDisplay = saved.currencyDisplay;
       if (Array.isArray(saved.expenses)) {
+        const knownCategoryFamilies = new Set(Object.values(DATASETS).flatMap(data => Object.keys(data.budget.perPersonJPY).map(categoryFamily)));
         defaults.expenses = saved.expenses.filter(expense => expense && typeof expense.id === 'string'
           && Number.isFinite(expense.amount) && expense.amount > 0 && expense.amount <= 1e9
-          && Object.values(DATASETS).some(data => Object.hasOwn(data.budget.perPersonJPY, expense.category))
-          && Object.values(DATASETS).some(data => data.days.some(day => day.date === expense.date))
+          && typeof expense.category === 'string'
+          && (Object.values(DATASETS).some(data => Object.hasOwn(data.budget.perPersonJPY, expense.category)) || knownCategoryFamilies.has(categoryFamily(expense.category)))
+          && (Object.values(DATASETS).some(data => data.days.some(day => day.date === expense.date)) || expense.date === '2027-01-26')
           && typeof expense.note === 'string');
       }
       return defaults;
@@ -172,10 +174,10 @@
     const route = routeStops.map((stop, index) => `<span class="route-stop">${html(stop)}</span>${index < routeStops.length - 1 ? '<span class="route-arrow" aria-hidden="true">→</span>' : ''}`).join('');
     const dayTrips = DATA.cities.filter(city => city.nights.startsWith('一日游')).map(city => `${html(city.name)} · ${html(city.nights)}`).join('<span aria-hidden="true"> / </span>');
     $('#page-itinerary').innerHTML = `
-      <div class="map-card"><button class="map-trigger" type="button" data-action="open-map" aria-label="放大日本 14 天路线图"><img src="./route-map.svg" alt="日本 14 天路线示意图：东京、河口湖、京都、奈良、大阪、札幌" width="680" height="590"><span class="map-caption"><span>从东京出发，去北海道看雪</span><span>${icon('expand')} 放大</span></span></button></div>
+      <div class="map-card"><button class="map-trigger" type="button" data-action="open-map" aria-label="放大日本 ${DATA.days.length} 天路线图"><img src="./route-map.svg" alt="日本 ${DATA.days.length} 天路线示意图：东京、河口湖、京都、奈良、大阪、札幌" width="680" height="590"><span class="map-caption"><span>从东京出发，去北海道看雪</span><span>${icon('expand')} 放大</span></span></button></div>
       <div class="route-strip" aria-label="路线与住宿晚数">${route}</div>
       <p class="route-daytrip note">${dayTrips}</p>
-      <div class="section-heading"><div><span class="eyebrow">YOUR WINTER JOURNEY</span><h1>14 天，一路向北</h1></div><span class="pill">${dateLabel(DATA.meta.startDate)} — ${dateLabel(DATA.meta.endDate)}</span></div>
+      <div class="section-heading"><div><span class="eyebrow">YOUR WINTER JOURNEY</span><h1>${DATA.days.length} 天，一路向北</h1></div><span class="pill">${dateLabel(DATA.meta.startDate)} — ${dateLabel(DATA.meta.endDate)}</span></div>
       <div class="date-strip" role="group" aria-label="选择行程日期">${DATA.days.map((entry, index) => `<button id="day-${entry.day}" type="button" class="day-button${index === selectedDay ? ' selected' : ''}${entry.date === today ? ' is-today' : ''}" data-day="${index}" aria-pressed="${index === selectedDay}" aria-label="D${entry.day} ${entry.date} ${html(entry.city)}${entry.date === today ? ' 今天' : ''}"><span class="day-number">D${entry.day}${entry.date === today ? '<span class="today-label">今天</span>' : ''}</span><span class="day-date">${dateLabel(entry.date)} <small>${entry.weekday}</small></span><span class="day-city">${html(entry.city)}</span></button>`).join('')}</div>
       <article class="day-card" aria-labelledby="day-theme">
         <header class="day-card-header"><span class="day-kicker">DAY ${String(day.day).padStart(2, '0')} <span>· ${html(day.city)}</span></span><h2 id="day-theme" class="day-theme">${html(day.theme)}</h2><p class="stay-line">${icon('stay')}<span>住宿区域 · ${html(day.stay)}</span></p><div id="day-progress">${progress(done, day.items.length, '今日行程')}</div></header>
@@ -335,7 +337,10 @@
       if (/^[\s]*[=+@-]/.test(text)) text = "'" + text;
       return '"' + text.replace(/"/g, '""') + '"';
     };
-    const rows = [['日期', '行程日', '分类', '金额（日元）', '美元约数', '汇率（日元/美元）', '备注', '谁付的', '人民币约数', '汇率（日元/人民币）'], ...state.expenses.map(expense => [expense.date, 'D' + DATA.days.find(day => day.date === expense.date).day, expense.category, expense.amount, (expense.amount / state.rate).toFixed(2), state.rate, expense.note, payerName(expense), (expense.amount / state.cnyRate).toFixed(2), state.cnyRate])];
+    const rows = [['日期', '行程日', '分类', '金额（日元）', '美元约数', '汇率（日元/美元）', '备注', '谁付的', '人民币约数', '汇率（日元/人民币）'], ...state.expenses.map(expense => {
+      const matchedDay = DATA.days.find(day => day.date === expense.date);
+      return [expense.date, matchedDay ? 'D' + matchedDay.day : '', expense.category, expense.amount, (expense.amount / state.rate).toFixed(2), state.rate, expense.note, payerName(expense), (expense.amount / state.cnyRate).toFixed(2), state.cnyRate];
+    })];
     const csv = '\uFEFF' + rows.map(row => row.map(csvCell).join(',')).join('\r\n');
     const url = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8;' }));
     const link = document.createElement('a');
