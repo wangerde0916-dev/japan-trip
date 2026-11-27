@@ -10,7 +10,8 @@ window.TRIP_DATA = {
     "route": [
       "东京 4晚",
       "河口湖 1晚",
-      "京都 3晚",
+      "夜巴 1晚",
+      "京都 2晚",
       "大阪 2晚",
       "札幌 4晚"
     ],
@@ -367,40 +368,123 @@ window.TRIP_DATA = {
       "day": 6,
       "date": "2027-02-01",
       "weekday": "周一",
-      "city": "河口湖 → 京都",
-      "stay": "京都站 / 四条一带青旅",
-      "theme": "移动日 · 祇园夜游",
+      "city": "河口湖 → 京都（夜巴）",
+      "stay": "夜行巴士（Fujiyama Liner 3 列独立座，省 1 晚京都房费）",
+      "theme": "清晨富士山 · 河口湖慢逛 · 夜巴赴京都",
       "items": [
         {
           "time": "上午",
           "type": "sight",
-          "title": "早上再看一次富士山（清晨最清楚）",
+          "title": "清晨湖边看富士山 & 吃高分早餐",
+          "note": "冬天清晨晴天率最高；Kodachi Cafe、CAFETINO MT.FUJI 周一均正常营业",
           "mapQuery": "Lake Kawaguchi",
           "costJPY": [
             0,
-            0
+            2000
           ],
           "verify": false
         },
         {
           "time": "中午",
-          "type": "transport",
-          "title": "河口湖 → 三岛（巴士）→ 新干线到京都",
-          "note": "全程约 4–5 小时。更省钱的方案：查有没有河口湖 → 京都/大阪的夜行巴士",
-          "mapQuery": "Mishima Station",
+          "type": "sight",
+          "title": "忍野八海 或 河口湖全景缆车",
+          "titleJa": "忍野八海",
+          "note": "退房后随身小包存河口湖站；大箱子已从东京宅急便寄往京都酒店，全程轻装乘巴士",
+          "mapQuery": "Oshino Hakkai",
           "costJPY": [
-            12000,
-            15000
+            500,
+            2000
           ],
           "verify": true
         },
         {
           "time": "傍晚",
           "type": "sight",
-          "title": "祇园花见小路 & 八坂神社",
-          "titleJa": "花見小路",
-          "note": "免费；不要拍照骚扰艺伎，有些私道禁止拍照",
-          "mapQuery": "Hanamikoji Street",
+          "title": "河口湖日归温泉洗澡 + 吃晚饭",
+          "titleJa": "富士眺望の湯 ゆらり / ふじやま温泉",
+          "note": "上夜巴前先泡汤洗漱、吃顿热乎晚饭，车上干干净净更好睡",
+          "mapQuery": "Fuji Yurari Hot Spring",
+          "costJPY": [
+            2500,
+            4500
+          ],
+          "verify": true
+        },
+        {
+          "time": "晚上",
+          "type": "transport",
+          "title": "20:30 河口湖站 → 京都站直达夜巴（Fujiyama Liner）",
+          "titleJa": "フジヤマライナー",
+          "note": "常规车为 3 列独立座（1+1+1）带车内厕所，提前 2 个月开票必抢；如售罄备选傍晚坐巴士回新宿转 WILLER / JR 3 列独立座夜巴",
+          "mapQuery": "Kawaguchiko Station",
+          "costJPY": [
+            6200,
+            10700
+          ],
+          "verify": true
+        }
+      ],
+      "tips": [
+        "省下 2/1 京都 1 晚房费 + 约 ¥5,000–8,000/人交通费，次日早 06:00 直达京都站无缝衔接无人清水寺",
+        "夜巴建议备好眼罩、耳塞和颈枕；全程公共交通，不用打车"
+      ],
+      "cityKey": "kawaguchiko",
+      "extraCityKeys": [
+        "kyoto"
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2027-02-02",
+      "weekday": "周二",
+      "city": "京都",
+      "stay": "京都",
+      "theme": "清晨 6 点无人清水寺 · 伏见稻荷 · 祇园",
+      "items": [
+        {
+          "time": "清晨",
+          "type": "transport",
+          "title": "06:00 抵京都站，存包乘市巴士 206 路 → 清水道",
+          "titleJa": "京都市バス 206系統",
+          "note": "京都站乌丸口 D2 站台首班约 05:45，12–15 分钟直达清水道（¥230 刷 Suica），大清早空车不堵；纯轨道备选 JR 东福寺转京阪至清水五条",
+          "mapQuery": "Kyoto Station Bus Terminal D2",
+          "costJPY": [
+            230,
+            500
+          ],
+          "verify": true
+        },
+        {
+          "time": "清晨",
+          "type": "sight",
+          "title": "06:15 八坂塔 · 二年坂 · 三年坂空街 → 06:45 清水寺日出",
+          "titleJa": "清水寺 / 二年坂・三年坂",
+          "note": "清水寺全年 06:00 开门，2 月初日出约 06:53；先拍几乎无人的石板坡道再进寺看晨光",
+          "mapQuery": "Kiyomizu-dera",
+          "costJPY": [
+            400,
+            500
+          ],
+          "verify": true
+        },
+        {
+          "time": "早上",
+          "type": "food",
+          "title": "下山吃热乎早餐 & 逛开门后的抹茶店",
+          "note": "推荐祇园 朝食 喜心（07:30 开，周二营业需预约）或鸭川 Kacto（08:00 开）；09:30 后逛 GOKAGO / 茶寮都路里",
+          "mapQuery": "Choshoku Kishin Kyoto",
+          "costJPY": [
+            1500,
+            4500
+          ],
+          "verify": true
+        },
+        {
+          "time": "下午",
+          "type": "stay",
+          "title": "15:00 回酒店办入住、取行李并午睡回血",
+          "note": "签收从东京寄来的大行李，夜巴后留 1–1.5 小时午休恢复精力",
+          "mapQuery": "Kyoto Station",
           "costJPY": [
             0,
             0
@@ -408,9 +492,22 @@ window.TRIP_DATA = {
           "verify": false
         },
         {
+          "time": "傍晚",
+          "type": "sight",
+          "title": "伏见稻荷大社（夕阳鸟居）& 祇园花见小路夜景",
+          "titleJa": "伏見稲荷大社 / 花見小路",
+          "note": "祇园四条坐京阪电车 9 分钟直达伏见稻荷；16:00 后旅行团撤退，往山上走过四辻路口人少很多；晚上顺逛祇园与八坂神社",
+          "mapQuery": "Fushimi Inari Taisha",
+          "costJPY": [
+            220,
+            500
+          ],
+          "verify": false
+        },
+        {
           "time": "晚餐",
           "type": "food",
-          "title": "锦市场附近简餐",
+          "title": "京都拉面 / 乌冬 或 锦市场附近简餐",
           "mapQuery": "Nishiki Market",
           "costJPY": [
             1000,
@@ -420,71 +517,8 @@ window.TRIP_DATA = {
         }
       ],
       "tips": [
-        "这一天车费最贵，是整趟交通的大头"
-      ],
-      "cityKey": "kyoto",
-      "extraCityKeys": [
-        "kawaguchiko"
-      ]
-    },
-    {
-      "day": 7,
-      "date": "2027-02-02",
-      "weekday": "周二",
-      "city": "京都",
-      "stay": "京都",
-      "theme": "伏见稻荷 · 清水寺",
-      "items": [
-        {
-          "time": "清晨",
-          "type": "sight",
-          "title": "伏见稻荷大社（千本鸟居）",
-          "titleJa": "伏見稲荷大社",
-          "note": "免费，24 小时开放，8 点前去人少",
-          "mapQuery": "Fushimi Inari Taisha",
-          "costJPY": [
-            0,
-            0
-          ],
-          "verify": false
-        },
-        {
-          "time": "上午",
-          "type": "sight",
-          "title": "清水寺",
-          "titleJa": "清水寺",
-          "mapQuery": "Kiyomizu-dera",
-          "costJPY": [
-            400,
-            500
-          ],
-          "verify": true
-        },
-        {
-          "time": "下午",
-          "type": "sight",
-          "title": "二年坂 · 三年坂 · 八坂塔",
-          "mapQuery": "Ninenzaka",
-          "costJPY": [
-            0,
-            1000
-          ],
-          "verify": false
-        },
-        {
-          "time": "晚餐",
-          "type": "food",
-          "title": "京都拉面或乌冬",
-          "mapQuery": "Kyoto Station ramen",
-          "costJPY": [
-            900,
-            1500
-          ],
-          "verify": false
-        }
-      ],
-      "tips": [
-        "京都市内建议坐地铁 + 步行，公交很挤"
+        "2 月初京都清晨约 0°C，清水舞台风大，帽子、手套、暖宝宝提前备齐",
+        "全程公共交通（市巴士 206 路 + 京阪电车 + 步行），不打车也很高效"
       ],
       "cityKey": "kyoto"
     },
@@ -538,7 +572,7 @@ window.TRIP_DATA = {
           "time": "晚上",
           "type": "transport",
           "title": "近铁回京都",
-          "note": "看完万灯笼直接回京都住第 3 晚，在京都站或四条吃热乎晚饭",
+          "note": "看完万灯笼直接回京都住第 2 晚，在京都站或四条吃热乎晚饭",
           "mapQuery": "Kyoto Station",
           "costJPY": [
             760,
@@ -1027,24 +1061,24 @@ window.TRIP_DATA = {
   ],
   "budget": {
     "perPersonJPY": {
-      "住宿（14 晚）": [
-        70000,
-        102000
+      "住宿（13 晚酒店 + 1 晚夜巴）": [
+        66000,
+        96000
       ],
       "餐饮（15 天）": [
         45000,
         60000
       ],
       "交通（不含国际机票）": [
-        47000,
-        68000
+        42000,
+        62000
       ],
       "门票 & 体验": [
-        10000,
-        20000
+        12000,
+        22000
       ]
     },
-    "note": "合计约 ¥172,000–250,000/人。雪祭期间札幌住宿会明显变贵。JR Pass 全国券对这条路线不划算，按段买票即可。"
+    "note": "合计约 ¥165,000–240,000/人（D6 坐夜巴省下 1 晚京都房费与新干线差价）。雪祭期间札幌住宿会明显变贵。全程公共交通按段买票即可。"
   },
   "checklist": [
     {
@@ -1081,6 +1115,11 @@ window.TRIP_DATA = {
       "group": "预订",
       "item": "新宿 → 河口湖高速巴士",
       "verify": false
+    },
+    {
+      "group": "预订",
+      "item": "河口湖 → 京都直达夜巴 Fujiyama Liner（提前 2 个月开票抢 3 列独立座）",
+      "verify": true
     },
     {
       "group": "出行",
@@ -1579,7 +1618,7 @@ window.TRIP_DATA = {
     {
       "key": "kyoto",
       "name": "京都",
-      "nights": "3 晚（D6–D8）",
+      "nights": "2 晚（D7–D8，含 D6 夜巴赴京都）",
       "mustSee": [
         "伏见稻荷大社（早上 8 点前）",
         "清水寺",
@@ -2308,7 +2347,8 @@ window.TRIP_DATA_PLUS = {
     "route": [
       "东京 4晚",
       "河口湖温泉旅馆 1晚",
-      "京都 3晚",
+      "夜巴 1晚",
+      "京都 2晚",
       "大阪 2晚",
       "札幌 3晚",
       "定山溪温泉旅馆 1晚"
@@ -2694,65 +2734,69 @@ window.TRIP_DATA_PLUS = {
       "day": 6,
       "date": "2027-02-01",
       "weekday": "周一",
-      "city": "河口湖 → 京都",
-      "stay": "四条河原町 / 京都站一带酒店（双人房 ¥14,000–22,000/晚）",
-      "theme": "移动日 · 祇园夜游",
+      "city": "河口湖 → 京都（夜巴）",
+      "stay": "夜行巴士（Fujiyama Liner 3 列独立座，省 1 晚京都房费）",
+      "theme": "清晨富士山 · 河口湖慢逛 · 夜巴赴京都",
       "items": [
         {
           "time": "上午",
           "type": "sight",
-          "title": "早上再看一次富士山（清晨最清楚）",
+          "title": "清晨湖边看富士山 & 吃高分早餐",
+          "note": "冬天清晨晴天率最高；Kodachi Cafe、CAFETINO MT.FUJI 周一均正常营业",
           "mapQuery": "Lake Kawaguchi",
           "costJPY": [
             0,
-            0
+            2000
           ],
           "verify": false
         },
         {
           "time": "中午",
-          "type": "transport",
-          "title": "河口湖 → 三岛（巴士）→ 新干线到京都",
-          "note": "全程约 4–5 小时。更省钱的方案：查有没有河口湖 → 京都/大阪的夜行巴士",
-          "mapQuery": "Mishima Station",
+          "type": "sight",
+          "title": "忍野八海 或 河口湖全景缆车",
+          "titleJa": "忍野八海",
+          "note": "退房后随身小包存河口湖站；大箱子已从东京宅急便寄往京都酒店，全程轻装乘巴士",
+          "mapQuery": "Oshino Hakkai",
           "costJPY": [
-            12000,
-            15000
+            500,
+            2000
           ],
           "verify": true
         },
         {
           "time": "傍晚",
           "type": "sight",
-          "title": "祇园花见小路 & 八坂神社",
-          "titleJa": "花見小路",
-          "note": "免费；不要拍照骚扰艺伎，有些私道禁止拍照",
-          "mapQuery": "Hanamikoji Street",
+          "title": "河口湖日归温泉洗澡 + 吃晚饭",
+          "titleJa": "富士眺望の湯 ゆらり / ふじやま温泉",
+          "note": "上夜巴前先泡汤洗漱、吃顿热乎晚饭，车上干干净净更好睡",
+          "mapQuery": "Fuji Yurari Hot Spring",
           "costJPY": [
-            0,
-            0
+            2500,
+            4500
           ],
-          "verify": false
+          "verify": true
         },
         {
-          "time": "晚餐",
-          "type": "food",
-          "title": "锦市场 / 四条河原町居酒屋",
-          "note": "长途移动后在四条附近吃顿轻松的晚餐",
-          "mapQuery": "Nishiki Market izakaya",
+          "time": "晚上",
+          "type": "transport",
+          "title": "20:30 河口湖站 → 京都站直达夜巴（Fujiyama Liner）",
+          "titleJa": "フジヤマライナー",
+          "note": "常规车为 3 列独立座（1+1+1）带车内厕所，提前 2 个月开票必抢；如售罄备选傍晚坐巴士回新宿转 WILLER / JR 3 列独立座夜巴",
+          "mapQuery": "Kawaguchiko Station",
           "costJPY": [
-            3000,
-            5000
+            6200,
+            10700
           ],
-          "verify": false
+          "verify": true
         }
       ],
       "tips": [
-        "这一天车费最贵，是整趟交通的大头"
+        "省下 2/1 京都 1 晚房费 + 约 ¥5,000–8,000/人交通费，次日早 06:00 直达京都站无缝衔接无人清水寺",
+        "夜巴建议备好眼罩、耳塞和颈枕；全程公共交通，不用打车"
       ],
-      "cityKey": "kyoto",
+      "cityKey": "kawaguchiko",
       "extraCityKeys": [
-        "kawaguchiko"
+        "kyoto"
       ]
     },
     {
@@ -2761,25 +2805,50 @@ window.TRIP_DATA_PLUS = {
       "weekday": "周二",
       "city": "京都",
       "stay": "四条河原町 / 京都站一带酒店（双人房 ¥14,000–22,000/晚）",
-      "theme": "伏见稻荷 · 清水寺",
+      "theme": "清晨 6 点无人清水寺 · 伏见稻荷 · 祇园",
       "items": [
         {
           "time": "清晨",
-          "type": "sight",
-          "title": "伏见稻荷大社（千本鸟居）",
-          "titleJa": "伏見稲荷大社",
-          "note": "免费，24 小时开放，8 点前去人少",
-          "mapQuery": "Fushimi Inari Taisha",
+          "type": "transport",
+          "title": "06:00 抵京都站，存包乘市巴士 206 路 → 清水道",
+          "titleJa": "京都市バス 206系統",
+          "note": "京都站乌丸口 D2 站台首班约 05:45，12–15 分钟直达清水道（¥230 刷 Suica），大清早空车不堵；纯轨道备选 JR 东福寺转京阪至清水五条",
+          "mapQuery": "Kyoto Station Bus Terminal D2",
           "costJPY": [
-            0,
-            0
+            230,
+            500
           ],
-          "verify": false
+          "verify": true
+        },
+        {
+          "time": "清晨",
+          "type": "sight",
+          "title": "06:15 八坂塔 · 二年坂 · 三年坂空街 → 06:45 清水寺日出",
+          "titleJa": "清水寺 / 二年坂・三年坂",
+          "note": "清水寺全年 06:00 开门，2 月初日出约 06:53；先拍几乎无人的石板坡道再进寺看晨光",
+          "mapQuery": "Kiyomizu-dera",
+          "costJPY": [
+            400,
+            500
+          ],
+          "verify": true
+        },
+        {
+          "time": "早上",
+          "type": "food",
+          "title": "下山吃热乎早餐 & 逛开门后的抹茶店",
+          "note": "推荐祇园 朝食 喜心（07:30 开，周二营业需预约）或鸭川 Kacto（08:00 开）；09:30 后逛 GOKAGO / 茶寮都路里",
+          "mapQuery": "Choshoku Kishin Kyoto",
+          "costJPY": [
+            1500,
+            4500
+          ],
+          "verify": true
         },
         {
           "time": "上午",
           "type": "sight",
-          "title": "和服租赁 + 清水寺一带拍照",
+          "title": "和服租赁 + 东山一带拍照（可选，09:00 后开门）",
           "note": "含发型约 ¥5,000–9,000，提前网上预约",
           "mapQuery": "Kiyomizu kimono rental",
           "costJPY": [
@@ -2789,25 +2858,27 @@ window.TRIP_DATA_PLUS = {
           "verify": true
         },
         {
-          "time": "上午",
-          "type": "sight",
-          "title": "清水寺",
-          "titleJa": "清水寺",
-          "mapQuery": "Kiyomizu-dera",
-          "costJPY": [
-            400,
-            500
-          ],
-          "verify": true
-        },
-        {
           "time": "下午",
-          "type": "sight",
-          "title": "二年坂 · 三年坂 · 八坂塔",
-          "mapQuery": "Ninenzaka",
+          "type": "stay",
+          "title": "15:00 回酒店办入住、取行李并午睡回血",
+          "note": "签收从东京寄来的大行李，夜巴后留 1–1.5 小时午休恢复精力",
+          "mapQuery": "Kyoto Station",
           "costJPY": [
             0,
-            1000
+            0
+          ],
+          "verify": false
+        },
+        {
+          "time": "傍晚",
+          "type": "sight",
+          "title": "伏见稻荷大社（夕阳鸟居）& 祇园花见小路夜景",
+          "titleJa": "伏見稲荷大社 / 花見小路",
+          "note": "祇园四条坐京阪电车 9 分钟直达伏见稻荷；16:00 后旅行团撤退，往山上走过四辻路口人少很多；晚上顺逛祇园与八坂神社",
+          "mapQuery": "Fushimi Inari Taisha",
+          "costJPY": [
+            220,
+            500
           ],
           "verify": false
         },
@@ -2825,7 +2896,8 @@ window.TRIP_DATA_PLUS = {
         }
       ],
       "tips": [
-        "京都市内建议坐地铁 + 步行，公交很挤"
+        "2 月初京都清晨约 0°C，清水舞台风大，帽子、手套、暖宝宝提前备齐",
+        "全程公共交通（市巴士 206 路 + 京阪电车 + 步行），不打车也很高效"
       ],
       "cityKey": "kyoto"
     },
@@ -2879,7 +2951,7 @@ window.TRIP_DATA_PLUS = {
           "time": "晚上",
           "type": "transport",
           "title": "近铁回京都",
-          "note": "看完万灯笼直接回京都住第 3 晚，在京都站或四条吃热乎晚饭",
+          "note": "看完万灯笼直接回京都住第 2 晚，在京都站或四条吃热乎晚饭",
           "mapQuery": "Kyoto Station",
           "costJPY": [
             760,
@@ -3383,24 +3455,24 @@ window.TRIP_DATA_PLUS = {
   ],
   "budget": {
     "perPersonJPY": {
-      "住宿（14 晚，2 人同住）": [
-        127000,
-        200000
+      "住宿（13 晚酒店 + 1 晚夜巴，2 人同住）": [
+        119000,
+        189000
       ],
       "餐饮（15 天）": [
         75000,
         108000
       ],
       "交通（不含国际机票）": [
-        52000,
-        73000
+        47000,
+        67000
       ],
       "门票 & 体验": [
-        22000,
-        40000
+        24000,
+        42000
       ]
     },
-    "note": "合计约 ¥276,000–421,000/人，平均每天约 2–3 万日元。2 个温泉旅馆和雪祭期间的札幌是住宿大头；1 人出行酒店费用约 ×1.6。"
+    "note": "合计约 ¥265,000–406,000/人（D6 坐夜巴省下 1 晚京都房费与新干线差价），平均每天约 1.8–2.7 万日元。2 个温泉旅馆和雪祭期间的札幌是住宿大头；1 人出行酒店费用约 ×1.6。"
   },
   "checklist": [
     {
@@ -3452,6 +3524,11 @@ window.TRIP_DATA_PLUS = {
       "group": "预订",
       "item": "新宿 → 河口湖高速巴士",
       "verify": false
+    },
+    {
+      "group": "预订",
+      "item": "河口湖 → 京都直达夜巴 Fujiyama Liner（提前 2 个月开票抢 3 列独立座）",
+      "verify": true
     },
     {
       "group": "出行",
@@ -4002,7 +4079,7 @@ window.TRIP_DATA_PLUS = {
     {
       "key": "kyoto",
       "name": "京都",
-      "nights": "3 晚（D6–D8）",
+      "nights": "2 晚（D7–D8，含 D6 夜巴赴京都）",
       "mustSee": [
         "伏见稻荷大社（早上 8 点前）",
         "清水寺",
@@ -4838,7 +4915,8 @@ window.TRIP_DATA_LUX = {
     "route": [
       "东京 4晚",
       "河口湖私汤旅馆 1晚",
-      "京都 3晚",
+      "夜巴 1晚",
+      "京都 2晚",
       "大阪 2晚",
       "札幌 3晚",
       "奥定山溪温泉旅馆 1晚"
@@ -5223,66 +5301,69 @@ window.TRIP_DATA_LUX = {
       "day": 6,
       "date": "2027-02-01",
       "weekday": "周一",
-      "city": "河口湖 → 京都",
-      "stay": "东山五星酒店（四季酒店 / 悦榕庄东山，双人房 ¥100,000–180,000/晚）",
-      "theme": "移动日 · 祇园夜游",
+      "city": "河口湖 → 京都（夜巴）",
+      "stay": "夜行巴士（Fujiyama Liner 3 列独立座，省 1 晚京都房费）",
+      "theme": "清晨富士山 · 河口湖慢逛 · 夜巴赴京都",
       "items": [
         {
           "time": "上午",
           "type": "sight",
-          "title": "早上再看一次富士山（清晨最清楚）",
+          "title": "清晨湖边看富士山 & 吃高分早餐",
+          "note": "冬天清晨晴天率最高；Kodachi Cafe、CAFETINO MT.FUJI 周一均正常营业",
           "mapQuery": "Lake Kawaguchi",
           "costJPY": [
             0,
-            0
+            2000
           ],
           "verify": false
         },
         {
           "time": "中午",
-          "type": "transport",
-          "title": "河口湖 → 三岛（包车）→ 新干线绿色车厢到京都",
-          "note": "包车省去换乘，绿色车厢座位更宽",
-          "mapQuery": "Mishima Station",
+          "type": "sight",
+          "title": "忍野八海 或 河口湖全景缆车",
+          "titleJa": "忍野八海",
+          "note": "退房后随身小包存河口湖站；大箱子已从东京宅急便寄往京都酒店，全程轻装乘巴士",
+          "mapQuery": "Oshino Hakkai",
           "costJPY": [
-            20000,
-            30000
+            500,
+            2000
           ],
           "verify": true
         },
         {
           "time": "傍晚",
           "type": "sight",
-          "title": "祇园花见小路 & 八坂神社",
-          "titleJa": "花見小路",
-          "note": "免费；不要拍照骚扰艺伎，有些私道禁止拍照",
-          "mapQuery": "Hanamikoji Street",
+          "title": "河口湖日归温泉洗澡 + 吃晚饭",
+          "titleJa": "富士眺望の湯 ゆらり / ふじやま温泉",
+          "note": "上夜巴前先泡汤洗漱、吃顿热乎晚饭，车上干干净净更好睡",
+          "mapQuery": "Fuji Yurari Hot Spring",
           "costJPY": [
-            0,
-            0
+            2500,
+            4500
           ],
-          "verify": false
+          "verify": true
         },
         {
-          "time": "晚餐",
-          "type": "food",
-          "title": "米其林怀石：菊乃井 本店",
-          "note": "京都老牌怀石，必须预约",
-          "mapQuery": "Kikunoi Honten",
+          "time": "晚上",
+          "type": "transport",
+          "title": "20:30 河口湖站 → 京都站直达夜巴（Fujiyama Liner）",
+          "titleJa": "フジヤマライナー",
+          "note": "常规车为 3 列独立座（1+1+1）带车内厕所，提前 2 个月开票必抢；如售罄备选傍晚坐巴士回新宿转 WILLER / JR 3 列独立座夜巴",
+          "mapQuery": "Kawaguchiko Station",
           "costJPY": [
-            35000,
-            55000
+            6200,
+            10700
           ],
-          "verify": true,
-          "titleJa": "菊乃井"
+          "verify": true
         }
       ],
       "tips": [
-        "这一天车费最贵，是整趟交通的大头"
+        "省下 2/1 京都 1 晚房费 + 约 ¥5,000–8,000/人交通费，次日早 06:00 直达京都站无缝衔接无人清水寺",
+        "夜巴建议备好眼罩、耳塞和颈枕；全程公共交通，不用打车"
       ],
-      "cityKey": "kyoto",
+      "cityKey": "kawaguchiko",
       "extraCityKeys": [
-        "kawaguchiko"
+        "kyoto"
       ]
     },
     {
@@ -5291,38 +5372,27 @@ window.TRIP_DATA_LUX = {
       "weekday": "周二",
       "city": "京都",
       "stay": "东山五星酒店（四季酒店 / 悦榕庄东山，双人房 ¥100,000–180,000/晚）",
-      "theme": "伏见稻荷 · 清水寺",
+      "theme": "清晨 6 点无人清水寺 · 伏见稻荷 · 祇园",
       "items": [
         {
           "time": "清晨",
-          "type": "sight",
-          "title": "伏见稻荷大社（千本鸟居）",
-          "titleJa": "伏見稲荷大社",
-          "note": "免费，24 小时开放，8 点前去人少",
-          "mapQuery": "Fushimi Inari Taisha",
+          "type": "transport",
+          "title": "06:00 抵京都站，存包乘市巴士 206 路 → 清水道",
+          "titleJa": "京都市バス 206系統",
+          "note": "京都站乌丸口 D2 站台首班约 05:45，12–15 分钟直达清水道（¥230 刷 Suica），大清早空车不堵；纯轨道备选 JR 东福寺转京阪至清水五条",
+          "mapQuery": "Kyoto Station Bus Terminal D2",
           "costJPY": [
-            0,
-            0
-          ],
-          "verify": false
-        },
-        {
-          "time": "上午",
-          "type": "sight",
-          "title": "和服租赁 + 清水寺一带拍照",
-          "note": "含发型约 ¥5,000–9,000，提前网上预约",
-          "mapQuery": "Kiyomizu kimono rental",
-          "costJPY": [
-            5000,
-            9000
+            230,
+            500
           ],
           "verify": true
         },
         {
-          "time": "上午",
+          "time": "清晨",
           "type": "sight",
-          "title": "清水寺",
-          "titleJa": "清水寺",
+          "title": "06:15 八坂塔 · 二年坂 · 三年坂空街 → 06:45 清水寺日出",
+          "titleJa": "清水寺 / 二年坂・三年坂",
+          "note": "清水寺全年 06:00 开门，2 月初日出约 06:53；先拍几乎无人的石板坡道再进寺看晨光",
           "mapQuery": "Kiyomizu-dera",
           "costJPY": [
             400,
@@ -5331,25 +5401,26 @@ window.TRIP_DATA_LUX = {
           "verify": true
         },
         {
-          "time": "下午",
-          "type": "sight",
-          "title": "二年坂 · 三年坂 · 八坂塔",
-          "mapQuery": "Ninenzaka",
+          "time": "早上",
+          "type": "food",
+          "title": "下山吃热乎早餐 & 逛开门后的抹茶店",
+          "note": "推荐祇园 朝食 喜心（07:30 开，周二营业需预约）或鸭川 Kacto（08:00 开）；09:30 后逛 GOKAGO / 茶寮都路里",
+          "mapQuery": "Choshoku Kishin Kyoto",
           "costJPY": [
-            0,
-            1000
+            1500,
+            4500
           ],
-          "verify": false
+          "verify": true
         },
         {
-          "time": "晚餐",
-          "type": "food",
-          "title": "料理人 じき 宮ざわ",
-          "note": "米其林一星，必须预约；周三休息，D7 是周二",
-          "mapQuery": "Jiki Miyazawa Kyoto",
+          "time": "上午",
+          "type": "sight",
+          "title": "和服租赁 + 东山一带拍照（可选，09:00 后开门）",
+          "note": "含发型约 ¥5,000–9,000，提前网上预约",
+          "mapQuery": "Kiyomizu kimono rental",
           "costJPY": [
-            20000,
-            30000
+            5000,
+            9000
           ],
           "verify": true
         },
@@ -5364,10 +5435,48 @@ window.TRIP_DATA_LUX = {
             7500
           ],
           "verify": true
+        },
+        {
+          "time": "下午",
+          "type": "stay",
+          "title": "15:00 回酒店办入住、取行李并午睡回血",
+          "note": "签收从东京寄来的大行李，夜巴后留 1–1.5 小时午休恢复精力",
+          "mapQuery": "Kyoto Station",
+          "costJPY": [
+            0,
+            0
+          ],
+          "verify": false
+        },
+        {
+          "time": "傍晚",
+          "type": "sight",
+          "title": "伏见稻荷大社（夕阳鸟居）& 祇园花见小路夜景",
+          "titleJa": "伏見稲荷大社 / 花見小路",
+          "note": "祇园四条坐京阪电车 9 分钟直达伏见稻荷；16:00 后旅行团撤退，往山上走过四辻路口人少很多；晚上顺逛祇园与八坂神社",
+          "mapQuery": "Fushimi Inari Taisha",
+          "costJPY": [
+            220,
+            500
+          ],
+          "verify": false
+        },
+        {
+          "time": "晚餐",
+          "type": "food",
+          "title": "料理人 じき 宮ざわ（或 菊乃井 本店）",
+          "note": "米其林级怀石/和食，必须预约；じき宮ざわ周三休，D7 周二营业",
+          "mapQuery": "Jiki Miyazawa Kyoto",
+          "costJPY": [
+            20000,
+            35000
+          ],
+          "verify": true
         }
       ],
       "tips": [
-        "京都市内建议坐地铁 + 步行，公交很挤"
+        "2 月初京都清晨约 0°C，清水舞台风大，帽子、手套、暖宝宝提前备齐",
+        "全程公共交通（市巴士 206 路 + 京阪电车 + 步行），不打车也很高效"
       ],
       "cityKey": "kyoto"
     },
@@ -5421,7 +5530,7 @@ window.TRIP_DATA_LUX = {
           "time": "晚上",
           "type": "transport",
           "title": "近铁回京都",
-          "note": "看完万灯笼直接回京都住第 3 晚，在京都站或四条吃热乎晚饭",
+          "note": "看完万灯笼直接回京都住第 2 晚，在京都站或四条吃热乎晚饭",
           "mapQuery": "Kyoto Station",
           "costJPY": [
             760,
@@ -5936,24 +6045,24 @@ window.TRIP_DATA_LUX = {
   ],
   "budget": {
     "perPersonJPY": {
-      "住宿（14 晚，2 人同住）": [
-        490000,
-        920000
+      "住宿（13 晚酒店 + 1 晚夜巴，2 人同住）": [
+        440000,
+        830000
       ],
       "餐饮（15 天）": [
         215000,
         380000
       ],
       "交通（不含国际机票）": [
-        92000,
-        135000
+        78000,
+        115000
       ],
       "门票 & 体验": [
-        53000,
-        105000
+        55000,
+        107000
       ]
     },
-    "note": "合计约 ¥850,000–1,540,000/人。大头是五星酒店和米其林餐厅；把其中两三晚换成舒适版酒店，可以省下二三十万。"
+    "note": "合计约 ¥788,000–1,432,000/人（D6 坐夜巴省下 1 晚京都房费与新干线差价）。大头是五星酒店和米其林餐厅；把其中两三晚换成舒适版酒店，可以省下二三十万。"
   },
   "checklist": [
     {
@@ -6010,6 +6119,11 @@ window.TRIP_DATA_LUX = {
       "group": "预订",
       "item": "新宿 → 河口湖高速巴士",
       "verify": false
+    },
+    {
+      "group": "预订",
+      "item": "河口湖 → 京都直达夜巴 Fujiyama Liner（提前 2 个月开票抢 3 列独立座）",
+      "verify": true
     },
     {
       "group": "出行",
@@ -6603,7 +6717,7 @@ window.TRIP_DATA_LUX = {
     {
       "key": "kyoto",
       "name": "京都",
-      "nights": "3 晚（D6–D8）",
+      "nights": "2 晚（D7–D8，含 D6 夜巴赴京都）",
       "mustSee": [
         "伏见稻荷大社（早上 8 点前）",
         "清水寺",
