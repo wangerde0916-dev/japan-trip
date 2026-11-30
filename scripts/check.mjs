@@ -370,11 +370,11 @@ await check('confirmed reset clears both modes and shared ledger without losing 
   assert.deepEqual(plain(app.context.TripApp.budgetTotals()), [309000, 498000]);
 });
 
-await check('v11 offline cache includes all three datasets and local assets', async () => {
+await check('v12 offline cache includes all three datasets and local assets', async () => {
   const sw = await read('sw.js');
   const sandbox = { self: { registration: { scope: 'https://example.test/japan-trip/' }, addEventListener() {} }, URL };
   vm.runInNewContext(sw + '\nglobalThis.cacheName = CACHE_NAME; globalThis.assets = ASSETS;', sandbox);
-  assert.equal(sandbox.cacheName, 'japan-winter-trip-v11');
+  assert.equal(sandbox.cacheName, 'japan-winter-trip-v12');
   for (const file of ['data.js', 'trip-data.json', 'trip-data-plus.json', 'trip-data-lux.json']) assert.ok(sandbox.assets.includes(`./${file}`));
   for (const asset of sandbox.assets) await access(new URL(asset, root));
 });
