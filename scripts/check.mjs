@@ -122,7 +122,7 @@ await check('mock 2027-02-05 selects D10 and highlights today; out of range sele
   assert.equal(app.context.TripApp.getDayIndexForDate('2027-02-05'), 9);
   assert.equal(app.context.TripApp.getDayIndexForDate('2026-11-16'), 0);
   assert.equal(app.context.TripApp.getDayIndexForDate('2027-01-27'), 0);
-  assert.equal(app.context.TripApp.getDayIndexForDate('2027-02-10'), 14);
+  assert.equal(app.context.TripApp.getDayIndexForDate('2027-02-11'), 15);
   assert.match(app.get('page-itinerary').innerHTML, /id="day-10"[^>]*class="day-button selected is-today"/);
   assert.match(app.get('page-itinerary').innerHTML, /DAY 10/);
   assert.match(boot().get('page-itinerary').innerHTML, /DAY 01/);
@@ -140,7 +140,7 @@ await check('D8 Mizuya Chaya and D13 Monday closures are marked closed and sorte
 
   const day13 = app.context.TripApp.nearbyFoodForDay(data.days[12]);
   const closedDay13 = plain(day13.filter(entry => entry.closed).map(entry => entry.food.name)).sort();
-  assert.deepEqual(closedDay13, ['奥芝商店 実家', '海鮮人 小樽运河店']);
+  assert.deepEqual(closedDay13, ['奥芝商店 実家']);
   assert.ok(day13.slice(0, -closedDay13.length).every(entry => !entry.closed));
   assert.ok(day13.slice(-closedDay13.length).every(entry => entry.closed));
   app.click({ day: '12' });
@@ -151,7 +151,7 @@ await check('budget totals use JSON categories and free/mixed price ranges are c
   const app = boot();
   const expected = Object.values(data.budget.perPersonJPY).reduce((sum, row) => [sum[0] + row[0], sum[1] + row[1]], [0, 0]);
   assert.deepEqual(plain(app.context.TripApp.budgetTotals()), expected);
-  assert.deepEqual(expected, [165000, 240000]);
+  assert.deepEqual(expected, [191000, 300000]);
   assert.equal(app.context.TripApp.yenRange([0, 0]), '免费');
   assert.equal(app.context.TripApp.yenRange([0, 1000]), '¥0–1,000');
 });
@@ -254,16 +254,19 @@ await check('HTML and manifest local assets exist and support a project subpath'
   for (const icon of manifest.icons) await access(new URL(icon.src, root));
 });
 
-await check('comfort mode rerenders all pages, D5/D14, calculated budget and ordered upgrade labels', () => {
+await check('comfort mode rerenders all pages, D5/D9/D14, calculated budget and ordered upgrade labels', () => {
   const app = boot();
   app.click({ mode: 'plus' });
   app.click({ day: '4' });
   assert.match(app.get('page-itinerary').innerHTML, /住宿区域 · 河口湖湖景温泉旅馆/);
+  app.click({ day: '8' });
+  assert.match(app.get('page-itinerary').innerHTML, /贵船神社/);
+  assert.match(app.get('page-itinerary').innerHTML, /晴明神社/);
   app.click({ day: '13' });
-  assert.match(app.get('page-itinerary').innerHTML, /DAY 14 <span>· 定山溪<\/span>/);
-  assert.deepEqual(plain(app.context.TripApp.budgetTotals()), [265000, 406000]);
-  assert.match(app.get('page-budget').innerHTML, /¥265,000–406,000/);
-  assert.match(app.get('page-budget').innerHTML, /aria-valuemax="406000"/);
+  assert.match(app.get('page-itinerary').innerHTML, /DAY 14 <span>· 曼谷<\/span>/);
+  assert.deepEqual(plain(app.context.TripApp.budgetTotals()), [295000, 476000]);
+  assert.match(app.get('page-budget').innerHTML, /¥295,000–476,000/);
+  assert.match(app.get('page-budget').innerHTML, /aria-valuemax="476000"/);
   assert.match(app.get('page-info').innerHTML, /舒适版（2 人同住/);
   for (const entry of plusData.checklist) assert.ok(app.get('page-checklist').innerHTML.includes(entry.item));
   const explore = app.get('page-explore').innerHTML;
@@ -274,7 +277,7 @@ await check('comfort mode rerenders all pages, D5/D14, calculated budget and ord
   }
   app.click({ mode: 'budget' });
   assert.doesNotMatch(app.get('page-explore').innerHTML, /class="upgrade-badge"/);
-  assert.deepEqual(plain(app.context.TripApp.budgetTotals()), [165000, 240000]);
+  assert.deepEqual(plain(app.context.TripApp.budgetTotals()), [191000, 300000]);
   assert.match(app.get('page-info').innerHTML, /青旅/);
 });
 
@@ -364,27 +367,27 @@ await check('confirmed reset clears both modes and shared ledger without losing 
   assert.deepEqual(app.saved().checklist, {});
   assert.deepEqual(app.saved().expenses, []);
   assert.equal(app.saved().rate, data.meta.currencyRates.jpyPerUsd);
-  assert.deepEqual(plain(app.context.TripApp.budgetTotals()), [265000, 406000]);
+  assert.deepEqual(plain(app.context.TripApp.budgetTotals()), [295000, 476000]);
 });
 
-await check('v9 offline cache includes all three datasets and local assets', async () => {
+await check('v10 offline cache includes all three datasets and local assets', async () => {
   const sw = await read('sw.js');
   const sandbox = { self: { registration: { scope: 'https://example.test/japan-trip/' }, addEventListener() {} }, URL };
   vm.runInNewContext(sw + '\nglobalThis.cacheName = CACHE_NAME; globalThis.assets = ASSETS;', sandbox);
-  assert.equal(sandbox.cacheName, 'japan-winter-trip-v9');
+  assert.equal(sandbox.cacheName, 'japan-winter-trip-v10');
   for (const file of ['data.js', 'trip-data.json', 'trip-data-plus.json', 'trip-data-lux.json']) assert.ok(sandbox.assets.includes(`./${file}`));
   for (const asset of sandbox.assets) await access(new URL(asset, root));
 });
 
 await check('all three budgets are calculated; luxury stays, tags and refresh selection are correct', () => {
   const app = boot();
-  for (const [mode, expected] of [['budget', [165000,240000]], ['plus',[265000,406000]], ['lux',[788000,1432000]]]) {
+  for (const [mode, expected] of [['budget', [191000,300000]], ['plus',[295000,476000]], ['lux',[870000,1580000]]]) {
     app.click({mode});
     assert.deepEqual(plain(app.context.TripApp.budgetTotals()), expected);
     assert.match(app.get('page-budget').innerHTML, new RegExp(`aria-valuemax="${expected[1]}"`));
   }
   app.click({day:'4'}); assert.match(app.get('page-itinerary').innerHTML, /住宿区域 · ふふ 河口湖/);
-  app.click({day:'13'}); assert.match(app.get('page-itinerary').innerHTML, /住宿区域 · 奥定山溪温泉 佳松御苑/);
+  app.click({day:'13'}); assert.match(app.get('page-itinerary').innerHTML, /住宿区域 · 曼谷湄南河畔顶奢酒店/);
   const expectedTags = luxData.cities.flatMap(city=>city.food).filter(food=>food.tier==='lux').length;
   assert.equal((app.get('page-explore').innerHTML.match(/class="lux-badge"/g)||[]).length,expectedTags);
   assert.equal(boot({saved:app.local.get(storageKey)}).context.document.title,'日本冬日手帖 · 豪华版');
@@ -456,8 +459,8 @@ await check('new currency defaults come from data; saved USD rate survives; CNY 
   assert.equal(app.saved().rate,150); assert.equal(app.saved().cnyRate,25);
   assert.equal(app.get('field-payer').value,'小王');
   assert.equal(app.get('field-note').value,'保留草稿');
-  assert.match(app.get('page-itinerary').innerHTML,/≈ CN¥28–52/); // D1 transport 700–1300 / 25.
-  assert.match(app.get('page-budget').innerHTML,/≈ CN¥10,600–16,240/);
+  assert.match(app.get('page-itinerary').innerHTML,/≈ CN¥0–40/); // D1 transport 0–1000 / 25.
+  assert.match(app.get('page-budget').innerHTML,/≈ CN¥11,800–19,040/);
   assert.match(app.get('page-explore').innerHTML,/≈ CN¥24–48/); // Cafe Tomorrow 600–1200 / 25.
   for (const mode of ['budget','plus','lux']) {
     app.click({mode}); assert.equal(app.saved().rate,150); assert.equal(app.saved().cnyRate,25);
@@ -508,8 +511,8 @@ await check('legacy v5 expenses (2027-01-26 and 13-night/14-day categories) surv
   assert.equal(app.saved().expenses.length, 2);
   const page = app.get('page-budget').innerHTML;
   assert.match(page, /class="amount">¥9,500/);
-  assert.match(page, /住宿（13 晚酒店 \+ 1 晚夜巴）[\s\S]*?已花 ¥8,000/);
-  assert.match(page, /餐饮（15 天）[\s\S]*?已花 ¥1,500/);
+  assert.match(page, /住宿（13 晚酒店 \+ 机场\/夜巴各 1 晚）[\s\S]*?已花 ¥8,000/);
+  assert.match(page, /餐饮（16 天）[\s\S]*?已花 ¥1,500/);
   app.click({ action: 'export-csv' });
   const csv = await app.blobs[0].text();
   assert.match(csv, /"2027-01-26","","住宿（13 晚）","8000"/);

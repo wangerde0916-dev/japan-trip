@@ -1,21 +1,22 @@
 {
   "meta": {
-    "title": "日本冬季 15 天舒适游：东京 · 富士山 · 京都 · 奈良 · 大阪 · 札幌",
+    "title": "日泰冬季 16 天舒适游：东京 · 富士山 · 京都 · 奈良 · 大阪 · 札幌 · 曼谷",
     "startDate": "2027-01-27",
-    "endDate": "2027-02-10",
+    "endDate": "2027-02-11",
     "travelers": "2 人（1 人从美国出发、1 人从中国出发，东京会合）",
     "style": "舒适版（2 人同住商务/设计酒店 + 2 晚温泉旅馆，几顿升级正餐）",
     "currency": "JPY",
     "route": [
-      "东京 4晚",
+      "羽田过夜 1晚",
+      "东京 3晚",
       "河口湖温泉旅馆 1晚",
       "夜巴 1晚",
       "京都 2晚",
       "大阪 2晚",
-      "札幌 3晚",
-      "定山溪温泉旅馆 1晚"
+      "札幌 2晚",
+      "曼谷 3晚"
     ],
-    "flightsNote": "去程：入境东京羽田机场（HND）。回程：2/10 从札幌新千岁（CTS）直飞香港（HKG）返回中国（注意 2027 春节 2/6 初一、2/10 初五是高峰，尽早锁票；持中国护照经香港转回内地凭行程单可免签过境 7 天）。国内段：2/6 大阪关西（KIX）→ 札幌新千岁（CTS）。",
+    "flightsNote": "去程：1/27 入境东京羽田机场（HND，当晚 T3 机场过夜）。日本段：2/6 大阪关西（KIX）→ 札幌新千岁（CTS），1/27 进 2/8 出仅 12 晚，日本 15 天单次签余量充足。跨国段：2/8 札幌新千岁（CTS）直飞曼谷（泰航 TG671 落 BKK / 泰亚航 X XJ621 落 DMK，泰国永久免签提前填 TDAC）。回程：2/11 曼谷直飞香港（HKG，约 2.5–3 小时）。",
     "disclaimer": "价格为估算区间（日元/人，按 2 人同住计；1 人住酒店约 ×1.6）。标记 verify:true 的出发前需在官网核实。",
     "ratingsNote": "美食评分来自 Google 地图，截取于 2026-11-16，仅供参考；营业时间和休息日出发前再确认。",
     "currencyRates": {
@@ -30,62 +31,52 @@
       "day": 1,
       "date": "2027-01-27",
       "weekday": "周三",
-      "city": "东京",
-      "stay": "浅草 / 银座一带商务或设计酒店（双人房 ¥15,000–25,000/晚）",
-      "theme": "抵达羽田 · 浅草夜景",
+      "city": "东京羽田",
+      "stay": "羽田机场 T3 过夜（不订房，省 1 晚东京酒店）",
+      "theme": "抵达羽田 · 机场过夜休整",
       "items": [
         {
-          "time": "下午",
+          "time": "下午/晚间",
           "type": "transport",
-          "title": "抵达羽田机场（HND），买交通卡",
-          "note": "iPhone 可直接在钱包里加 Suica；羽田→浅草/东银座坐京急线直通约 30–35 分钟",
-          "mapQuery": "Haneda Airport",
-          "costJPY": [
-            700,
-            1300
-          ],
-          "verify": false
-        },
-        {
-          "time": "傍晚",
-          "type": "stay",
-          "title": "入住浅草/银座酒店",
-          "note": "2 人同住，每人每晚约 ¥7,500–12,500",
-          "mapQuery": "Asakusa hotel",
-          "costJPY": [
-            7500,
-            12500
-          ],
-          "verify": false
-        },
-        {
-          "time": "晚上",
-          "type": "sight",
-          "title": "浅草寺 & 雷门夜景",
-          "titleJa": "浅草寺",
-          "note": "夜里游客少，灯光好拍，免费",
-          "mapQuery": "Senso-ji Asakusa",
+          "title": "抵达羽田机场（HND）T3，与伙伴会合并开通 Suica",
+          "note": "iPhone 可直接在钱包里加 Suica；羽田 T3 24 小时开放且治安很好",
+          "mapQuery": "Haneda Airport Terminal 3",
           "costJPY": [
             0,
-            0
+            1000
           ],
           "verify": false
         },
         {
           "time": "晚餐",
           "type": "food",
-          "title": "便利店或松屋/吉野家",
-          "note": "第一天倒时差，吃简单点",
-          "mapQuery": "Asakusa",
+          "title": "羽田 T3 4F 江户小路晚餐 / 24 小时便利店",
+          "titleJa": "江戸小路",
+          "note": "机场内有拉面、吉野家与 24 小时便利店，先吃顿热饭倒时差",
+          "mapQuery": "Edo Koji Haneda Airport",
           "costJPY": [
-            600,
-            1000
+            800,
+            1800
           ],
           "verify": false
+        },
+        {
+          "time": "晚上",
+          "type": "stay",
+          "title": "羽田 T3 过夜（付费淋浴间 或 直连「泉天空の湯」）",
+          "titleJa": "泉天空の湯 羽田空港",
+          "note": "2F/3F 有免费长椅过夜（带眼罩耳塞）；2F 到达层 24h 淋浴间约 ¥1,500/30 分钟；想泡天然温泉过夜可去 T3 二楼直连的泉天空の湯（含深夜费约 ¥8,800）",
+          "mapQuery": "Izumi Tenku no Yu Haneda Airport",
+          "costJPY": [
+            0,
+            1500
+          ],
+          "verify": true
         }
       ],
       "tips": [
-        "倒时差：当天别排太满，早点睡"
+        "省下 1/27 当晚东京酒店房费；羽田空调偏凉，羽绒服盖身上 + 带眼罩耳塞",
+        "明早 06:30 乘京急线直通进城，先把箱子免费寄存东京酒店前台再去筑地吃早饭"
       ],
       "cityKey": "tokyo"
     },
@@ -95,8 +86,20 @@
       "weekday": "周四",
       "city": "东京",
       "stay": "浅草 / 银座一带商务或设计酒店（双人房 ¥15,000–25,000/晚）",
-      "theme": "上野 · 秋叶原 · 东京站",
+      "theme": "筑地 · 小网神社 · 上野秋叶原 · 浅草夜景",
       "items": [
+        {
+          "time": "清晨",
+          "type": "transport",
+          "title": "06:30 京急线羽田 T3 → 东京酒店免费存行李",
+          "note": "京急线直通浅草/东银座/新桥/品川约 30–35 分钟，全程公共交通不换乘",
+          "mapQuery": "Asakusa Station Tokyo",
+          "costJPY": [
+            500,
+            700
+          ],
+          "verify": false
+        },
         {
           "time": "早上",
           "type": "food",
@@ -108,6 +111,19 @@
             6000
           ],
           "verify": true
+        },
+        {
+          "time": "上午",
+          "type": "sight",
+          "title": "小网神社（东京最强运厄除 & 钱洗招财）",
+          "titleJa": "小網神社",
+          "note": "日本桥人形町，离筑地/东京站很近；在「钱洗辨天」用竹篮圣水洗钱币当钱母，御守很火早去排队少",
+          "mapQuery": "Koami Shrine Tokyo",
+          "costJPY": [
+            0,
+            1000
+          ],
+          "verify": false
         },
         {
           "time": "上午",
@@ -170,6 +186,19 @@
           ],
           "verify": true,
           "titleJa": "チームラボ プラネッツ"
+        },
+        {
+          "time": "晚上",
+          "type": "sight",
+          "title": "入住酒店休整 + 浅草寺 & 雷门夜景",
+          "titleJa": "浅草寺",
+          "note": "15:00 后可回酒店办理入住洗漱；晚间浅草寺游客少、灯光极好拍",
+          "mapQuery": "Senso-ji Asakusa",
+          "costJPY": [
+            0,
+            0
+          ],
+          "verify": false
         }
       ],
       "tips": [
@@ -441,9 +470,9 @@
         {
           "time": "晚上",
           "type": "transport",
-          "title": "20:30 河口湖站 → 京都站直达夜巴（Fujiyama Liner）",
+          "title": "20:32 河口湖站 → 05:57 京都站直达夜巴（Fujiyama Liner）",
           "titleJa": "フジヤマライナー",
-          "note": "常规车为 3 列独立座（1+1+1）带车内厕所，提前 2 个月开票必抢；如售罄备选傍晚坐巴士回新宿转 WILLER / JR 3 列独立座夜巴",
+          "note": "河口湖站 2 号站台 20:32 发车，次日 05:57 抵京都站八条口 F3；务必认准「3列独立シート」（带拉帘+厕所），提前 2 个月抢票；如售罄备选回新宿转 WILLER / JR 3 列独立座夜巴",
           "mapQuery": "Kawaguchiko Station",
           "costJPY": [
             6200,
@@ -467,7 +496,7 @@
       "weekday": "周二",
       "city": "京都",
       "stay": "四条河原町 / 京都站一带酒店（双人房 ¥14,000–22,000/晚）",
-      "theme": "清晨 6 点无人清水寺 · 伏见稻荷 · 祇园",
+      "theme": "清晨 6 点无人清水寺 · 伏见稻荷 · 御金神社",
       "items": [
         {
           "time": "清晨",
@@ -534,9 +563,9 @@
         {
           "time": "傍晚",
           "type": "sight",
-          "title": "伏见稻荷大社（夕阳鸟居）& 祇园花见小路夜景",
+          "title": "伏见稻荷大社 & 祇园花见小路（顺逛 24h 御金神社）",
           "titleJa": "伏見稲荷大社 / 花見小路",
-          "note": "祇园四条坐京阪电车 9 分钟直达伏见稻荷；16:00 后旅行团撤退，往山上走过四辻路口人少很多；晚上顺逛祇园与八坂神社",
+          "note": "祇园四条坐京阪电车 9 分钟直达伏见稻荷（16:00 后人少）；晚上逛祇园八坂神社，市中心二条城附近的「御金神社」（全日本唯一纯金鸟居、求财运）24 小时开放，顺路可去",
           "mapQuery": "Fushimi Inari Taisha",
           "costJPY": [
             220,
@@ -637,31 +666,46 @@
       "weekday": "周四",
       "city": "京都 → 大阪",
       "stay": "难波一带酒店（双人房 ¥14,000–20,000/晚）",
-      "theme": "岚山 · 金阁寺 · 夜抵大阪",
+      "theme": "立春玄学北线：叡山电车 · 贵船神社 · 晴明神社 · 金阁寺",
       "items": [
         {
-          "time": "清晨",
-          "type": "sight",
-          "title": "退房寄行李，岚山竹林小径",
-          "titleJa": "竹林の小径",
-          "note": "行李先寄京都酒店或京都站；竹林免费，越早越好",
-          "mapQuery": "Arashiyama Bamboo Grove",
+          "time": "上午",
+          "type": "transport",
+          "title": "退房寄行李，出町柳乘「叡山电车 KIRARA 展望列车」→ 贵船口",
+          "titleJa": "叡山電鉄 きらら",
+          "note": "刷 Suica 即可（免额外特急费），提前查 KIRARA 超大玻璃窗班次；贵船口站门口转京都巴士 33 路（5 分钟）直达贵船神社",
+          "mapQuery": "Demachiyanagi Station Eizan Railway",
           "costJPY": [
-            0,
-            0
+            700,
+            1100
           ],
-          "verify": false
+          "verify": true
         },
         {
           "time": "上午",
           "type": "sight",
-          "title": "渡月桥 & 天龙寺",
-          "mapQuery": "Togetsukyo Bridge",
+          "title": "贵船神社（红灯笼石阶 & 水占卜）",
+          "titleJa": "貴船神社",
+          "note": "京都水神与结缘圣地！招牌「水占卜」（¥200）空白签纸放进神水里文字才会浮现（扫码自带中文解签）；顺逛结社与奥宫",
+          "mapQuery": "Kifune Shrine Kyoto",
+          "costJPY": [
+            200,
+            500
+          ],
+          "verify": false
+        },
+        {
+          "time": "中午",
+          "type": "sight",
+          "title": "晴明神社（2/4 立春当天 · 晴明井转吉位）",
+          "titleJa": "晴明神社",
+          "note": "祭祀阴阳师安倍晴明；院内晴明井每年立春（2/4）旋转至当年吉位，摸厄除桃去霉运、可求立春/五芒星御守",
+          "mapQuery": "Seimei Shrine Kyoto",
           "costJPY": [
             0,
-            800
+            1000
           ],
-          "verify": true
+          "verify": false
         },
         {
           "time": "下午",
@@ -675,19 +719,6 @@
             500
           ],
           "verify": true
-        },
-        {
-          "time": "中午",
-          "type": "food",
-          "title": "岚山汤豆腐套餐（ゆどうふ嵯峨野）",
-          "note": "庭院老宅里吃，约 ¥4,400",
-          "mapQuery": "Yudofu Sagano",
-          "costJPY": [
-            4400,
-            5000
-          ],
-          "verify": true,
-          "titleJa": "湯豆腐"
         },
         {
           "time": "傍晚",
@@ -715,7 +746,8 @@
         }
       ],
       "tips": [
-        "如果节奏想更轻松，也可上午玩完岚山后直接提前移去大阪"
+        "贵船在京都北山里，比市区冷 3–5°C 且易结冰，务必穿防滑鞋、戴手套",
+        "贵船、出町柳、晴明神社、金阁寺都在京都正北一条线上，全程公交+电车不走回头路"
       ],
       "cityKey": "kyoto",
       "extraCityKeys": [
@@ -870,9 +902,9 @@
       "day": 12,
       "date": "2027-02-07",
       "weekday": "周日",
-      "city": "札幌",
+      "city": "札幌（+可选小樽）",
       "stay": "札幌",
-      "theme": "雪祭三会场",
+      "theme": "雪祭三会场（或傍晚冲小樽雪灯之路）",
       "items": [
         {
           "time": "上午",
@@ -901,7 +933,7 @@
           "time": "下午",
           "type": "sight",
           "title": "つどーむ会场（雪滑梯等体验）",
-          "note": "10:00–16:00，从地铁荣町站坐接驳巴士",
+          "note": "10:00–16:00（荣町站接驳车）；如果很想去小樽，也可 15:00 坐 JR（40 分钟）冲小樽运河看雪灯之路夜景，20:30 回札幌",
           "mapQuery": "Tsudome Sapporo",
           "costJPY": [
             0,
@@ -936,78 +968,65 @@
         }
       ],
       "tips": [
-        "地面结冰很滑：鞋要防滑，或在当地便利店买鞋底防滑钉"
+        "地面结冰很滑：鞋要防滑，或在当地便利店买鞋底防滑钉",
+        "明早 10:00（泰航）或 11:55（亚航）从新千岁直飞曼谷，今晚提前打包并把 2 套夏装放箱子最上面"
       ],
-      "cityKey": "sapporo"
+      "cityKey": "sapporo",
+      "extraCityKeys": [
+        "otaru"
+      ]
     },
     {
       "day": 13,
       "date": "2027-02-08",
       "weekday": "周一",
-      "city": "小樽",
-      "stay": "札幌",
-      "theme": "小樽运河 · 雪灯之路",
+      "city": "札幌 → 曼谷",
+      "stay": "曼谷 BTS Siam/Asok 或湄南河畔四/五星酒店（双人房 ¥10,000–18,000/晚）",
+      "theme": "新千岁直飞曼谷 · 热带夜市 · 惠恭王象神庙",
       "items": [
         {
           "time": "上午",
           "type": "transport",
-          "title": "JR 札幌 → 小樽（约 40 分钟）",
-          "mapQuery": "Otaru Station",
+          "title": "早起乘 JR 去新千岁机场 → 直飞曼谷（CTS → BKK/DMK）",
+          "note": "泰航 TG671 约 10:00→15:50 落素万那普 BKK（含行李餐食推荐）；泰亚航 X XJ621 约 11:55→18:05 落廊曼 DMK（约 7.5–8 小时；泰国永久免签，提前免费填 TDAC）",
+          "mapQuery": "Suvarnabhumi Airport Bangkok",
           "costJPY": [
-            750,
-            900
+            35000,
+            75000
           ],
           "verify": true
-        },
-        {
-          "time": "上午",
-          "type": "sight",
-          "title": "堺町通 & 音乐盒堂 & 北一硝子",
-          "mapQuery": "Otaru Music Box Museum",
-          "costJPY": [
-            0,
-            1000
-          ],
-          "verify": false
-        },
-        {
-          "time": "中午",
-          "type": "food",
-          "title": "三角市场海鲜丼",
-          "mapQuery": "Sankaku Market Otaru",
-          "costJPY": [
-            2000,
-            3500
-          ],
-          "verify": false
         },
         {
           "time": "傍晚",
-          "type": "sight",
-          "title": "小樽雪灯之路（运河会场 & 手宫线会场）",
-          "titleJa": "小樽雪あかりの路",
-          "note": "2027 年日期官方尚未公布；往年是 2 月上旬连续 8 天、17:00–21:00，2/8 覆盖活动期概率更高。如未开幕就看运河夜景",
-          "mapQuery": "Otaru Canal",
+          "type": "stay",
+          "title": "机场快线 / BTS 进城办入住、换夏装",
+          "note": "2 月曼谷 25–31°C 全年最舒服凉季；机场快线 Airport Rail Link 30 分钟进市区不堵车",
+          "mapQuery": "Siam BTS Station Bangkok",
           "costJPY": [
-            0,
-            0
+            5000,
+            9000
           ],
-          "verify": true
+          "verify": false
         },
         {
           "time": "晚上",
-          "type": "transport",
-          "title": "JR 回札幌",
-          "mapQuery": "Sapporo Station",
+          "type": "sight",
+          "title": "惠恭王象神庙（深夜香火）& 夜市泰餐 + 泰式按摩",
+          "titleJa": "Huai Khwang Ganesha Shrine",
+          "note": "MRT Huai Khwang 站 4 号口出站即到，24 小时营业，曼谷本地人夜晚最爱求智慧事业财运（旁有拉胡防小人）；顺逛乔德夜市或惠恭王夜市并做泰式按摩",
+          "mapQuery": "Huai Khwang Ganesha Shrine Bangkok",
           "costJPY": [
-            750,
-            900
+            1500,
+            3500
           ],
-          "verify": true
+          "verify": false
         }
       ],
-      "tips": [],
-      "cityKey": "otaru",
+      "tips": [
+        "北海道冬天防 JR 延误，建议 07:00 前从札幌站出发去新千岁机场",
+        "冰火两重天：提前在箱子顶层放好短袖短裤和凉拖，落地即换装"
+      ],
+      "cityKey": "bangkok",
       "extraCityKeys": [
         "sapporo"
       ]
@@ -1016,79 +1035,142 @@
       "day": 14,
       "date": "2027-02-09",
       "weekday": "周二",
-      "city": "定山溪",
-      "stay": "定山溪温泉旅馆（含晚餐 + 早餐）",
-      "theme": "住进温泉乡 · 雪中泡汤",
+      "city": "曼谷",
+      "stay": "曼谷 BTS Siam/Asok 或湄南河畔四/五星酒店（双人房 ¥10,000–18,000/晚）",
+      "theme": "大皇宫郑王庙 · 暹罗天地（ICONSIAM）· 龙莲寺",
       "items": [
         {
           "time": "上午",
-          "type": "food",
-          "title": "札幌站根室花まる回转寿司",
-          "note": "先取号再去逛街，等位可能 1–2 小时",
-          "mapQuery": "Nemuro Hanamaru Sapporo Station",
+          "type": "sight",
+          "title": "大皇宫 & 卧佛寺（顺路可选唐人街龙莲寺春节拜太岁）",
+          "note": "MRT Sanam Chai 站直达，穿着需过膝盖不露肩；唐人街龙莲寺（Wat Mangkon）正值大年初四求签拜太岁很应景",
+          "mapQuery": "The Grand Palace Bangkok",
           "costJPY": [
             2500,
-            4500
+            3500
           ],
           "verify": true
         },
         {
           "time": "下午",
-          "type": "transport",
-          "title": "巴士去定山溪（约 1 小时），带上行李",
-          "note": "",
-          "mapQuery": "Jozankei Onsen",
+          "type": "sight",
+          "title": "郑王庙（黎明寺）& 湄南河游船",
+          "note": "河对岸坐渡轮即达，穿浅色衣服超好拍；随后乘游船 10 分钟直靠暹罗天地专属码头",
+          "mapQuery": "Wat Arun Bangkok",
           "costJPY": [
-            800,
-            2000
+            1000,
+            1500
           ],
           "verify": true
         },
         {
           "time": "傍晚",
-          "type": "stay",
-          "title": "入住定山溪温泉旅馆",
-          "note": "推荐：ぬくもりの宿 ふる川；备选：章月グランドホテル",
-          "mapQuery": "Nukumori no Yado Furukawa",
-          "costJPY": [
-            20000,
-            35000
-          ],
-          "verify": true
-        },
-        {
-          "time": "晚上",
-          "type": "food",
-          "title": "旅馆晚餐",
-          "note": "含在房费里",
-          "mapQuery": "Jozankei",
+          "type": "sight",
+          "title": "暹罗天地（ICONSIAM）逛吃 & 湄南河夜景喷泉",
+          "note": "G 层 SookSiam 室内水上市场、6F 室内瀑布、7F 星巴克河景露台看日落，晚间河畔广场有免费音乐喷泉秀",
+          "mapQuery": "ICONSIAM Bangkok",
           "costJPY": [
             0,
-            0
+            3000
           ],
           "verify": false
+        },
+        {
+          "time": "晚餐",
+          "type": "food",
+          "title": "湄南河景泰餐（Supanniga Eating Room 或 暹罗天地餐厅）",
+          "note": "露台看郑王庙夜景吃咖喱蟹与冬阴功，建议提前预约",
+          "mapQuery": "Supanniga Eating Room Tha Tien",
+          "costJPY": [
+            3500,
+            6500
+          ],
+          "verify": true
         }
       ],
       "tips": [
-        "藻岩山夜景挪到 D12 或 D13 晚上去",
-        "旅馆里有浴衣，可以穿着去泡汤、吃饭"
+        "大皇宫门口声称「今天大皇宫关门」的搭讪全都是骗子，直接走官方正门入口即可",
+        "想请正规泰国护身符/佛牌只去大寺庙官方流通处，绝不跟陌生人去私人佛牌店或做法事"
       ],
-      "cityKey": "sapporo"
+      "cityKey": "bangkok"
     },
     {
       "day": 15,
       "date": "2027-02-10",
       "weekday": "周三",
-      "city": "札幌 → 香港",
+      "city": "曼谷",
+      "stay": "曼谷 BTS Siam/Asok 或湄南河畔四/五星酒店（双人房 ¥10,000–18,000/晚）",
+      "theme": "实弹打枪 · 四面佛 · 暹罗商圈 · 朱拉隆功夜市",
+      "items": [
+        {
+          "time": "上午",
+          "type": "sight",
+          "title": "曼谷正规军方靶场实弹打枪（陆军第二骑兵师军营内）",
+          "note": "BTS Sanam Pao / Victory Monument 站附近，1 对 1 教练零基础可打；必带护照原件、穿运动鞋与高领口上衣；严禁带空弹壳去机场！",
+          "mapQuery": "Bangkok Shooting Range Royal Thai Army 2nd Cavalry Division",
+          "costJPY": [
+            8500,
+            20000
+          ],
+          "verify": true
+        },
+        {
+          "time": "下午",
+          "type": "sight",
+          "title": "四面佛 + CentralWorld 象神 / 爱神祈福",
+          "note": "BTS Chit Lom 站步行 3 分钟；只在围栏内官方摊位买香花（约 50–100 泰铢，避开外围高价拉客），顺时针拜完四面",
+          "mapQuery": "Erawan Shrine Bangkok",
+          "costJPY": [
+            300,
+            800
+          ],
+          "verify": false
+        },
+        {
+          "time": "下午",
+          "type": "sight",
+          "title": "暹罗商圈扫街（暹罗百丽宫 / 暹罗广场泰潮）",
+          "note": "Siam Square / Siam Center 逛泰国本土潮牌与买手店（Carnival、Gentlewoman 等），顺吃 After You 芒果冰",
+          "mapQuery": "Siam Paragon Bangkok",
+          "costJPY": [
+            0,
+            5000
+          ],
+          "verify": false
+        },
+        {
+          "time": "晚上",
+          "type": "food",
+          "title": "朱拉隆功大学美食街（Banthat Thong）+ 2 小时泰式按摩",
+          "note": "Jeh O Chula 妈妈面等街头名店云集；饭后去 Let’s Relax 或 Health Land 舒舒服服按 2 小时",
+          "mapQuery": "Banthat Thong Road Bangkok",
+          "costJPY": [
+            2500,
+            6000
+          ],
+          "verify": false
+        }
+      ],
+      "tips": [
+        "去靶场自己坐 BTS 轻轨直达，不要跟突突车/出租车司机去所谓推荐靶场",
+        "再次提醒：任何空弹壳/纪念弹都绝不能装进随身包或托运行李带去机场"
+      ],
+      "cityKey": "bangkok"
+    },
+    {
+      "day": 16,
+      "date": "2027-02-11",
+      "weekday": "周四",
+      "city": "曼谷 → 香港",
       "stay": "-",
-      "theme": "买伴手礼 · 新千岁直飞香港",
+      "theme": "Big C 扫货伴手礼 · 直飞香港返程",
       "items": [
         {
           "time": "上午",
           "type": "food",
-          "title": "札幌站/大丸买伴手礼",
-          "note": "白色恋人、六花亭、ROYCE 生巧",
-          "mapQuery": "Daimaru Sapporo",
+          "title": "CentralWorld & Big C 超市买泰式伴手礼",
+          "note": "芒果干、手标泰茶、小老板海苔、青草膏一站买齐；满 2,000 泰铢可办退税",
+          "mapQuery": "Big C Supercenter Ratchadamri Bangkok",
           "costJPY": [
             2000,
             5000
@@ -1096,45 +1178,45 @@
           "verify": false
         },
         {
-          "time": "上午",
+          "time": "下午",
           "type": "transport",
-          "title": "定山溪 → 札幌站（巴士）→ JR 去新千岁机场",
-          "note": "伴手礼可以在札幌站或新千岁机场买；搭乘新千岁（CTS）直飞香港（HKG）航班返程",
-          "mapQuery": "New Chitose Airport",
+          "title": "机场快线 / BTS 去机场 → 曼谷直飞香港（HKG）",
+          "note": "BKK 乘 Airport Rail Link 约 30 分钟直达不堵车；直飞香港约 2.5–3 小时；持中国护照经香港转回内地凭行程单可免签过境 7 天",
+          "mapQuery": "Suvarnabhumi Airport Bangkok",
           "costJPY": [
-            2000,
-            3300
+            300,
+            1000
           ],
           "verify": true
         }
       ],
       "tips": [
-        "冬季北海道 JR 与航班常因暴雪延误，建议提前 3.5–4 小时前往新千岁机场，富裕时间逛机场",
-        "持中国护照经香港转回内地，凭护照与行程单可免签过境香港停留 7 天"
+        "退房前彻底检查随身包与口袋，确保没有残留任何靶场弹壳",
+        "素万那普机场免税店和出境排队人多，建议提前 3 小时抵达机场"
       ],
-      "cityKey": "sapporo"
+      "cityKey": "bangkok"
     }
   ],
   "budget": {
     "perPersonJPY": {
-      "住宿（13 晚酒店 + 1 晚夜巴，2 人同住）": [
-        119000,
-        189000
+      "住宿（13 晚酒店 + 机场/夜巴各 1 晚，2 人同住）": [
+        102000,
+        165000
       ],
-      "餐饮（15 天）": [
-        75000,
-        108000
+      "餐饮（16 天）": [
+        78000,
+        114000
       ],
-      "交通（不含国际机票）": [
-        47000,
-        67000
+      "交通（含大阪→札幌 & 札幌→曼谷机票）": [
+        80000,
+        135000
       ],
-      "门票 & 体验": [
-        24000,
-        42000
+      "门票 & 体验（含曼谷打枪/按摩）": [
+        35000,
+        62000
       ]
     },
-    "note": "合计约 ¥265,000–406,000/人（D6 坐夜巴省下 1 晚京都房费与新干线差价），平均每天约 1.8–2.7 万日元。2 个温泉旅馆和雪祭期间的札幌是住宿大头；1 人出行酒店费用约 ×1.6。"
+    "note": "合计约 ¥295,000–476,000/人（不含去程飞东京与回程曼谷飞香港机票）。曼谷四/五星酒店性价比极高，1/27 机场过夜与 2/1 夜巴进一步压低了日本住宿开销。"
   },
   "checklist": [
     {
@@ -1154,7 +1236,7 @@
     },
     {
       "group": "预订",
-      "item": "国际机票（去程入境东京羽田 HND，回程 2/10 札幌新千岁 CTS 直飞香港）",
+      "item": "国际机票（去程 1/27 东京羽田 HND，2/8 札幌新千岁 CTS 直飞曼谷，回程 2/11 曼谷直飞香港）",
       "verify": false
     },
     {
@@ -1219,7 +1301,7 @@
     },
     {
       "group": "中国出发的朋友",
-      "item": "日本单次旅游签证：只能通过日本使领馆指定旅行社办理，个人不能直接递交；单次签入境次日起算最长停留 15 天（1/27 进、2/10 出共 14 晚，合规且留 1 天暴雪缓冲）。至少提前 1 个月办",
+      "item": "日本单次旅游签证：只能通过日本使领馆指定旅行社办理；单次签入境次日起算最长 15 天（1/27 进、2/8 飞曼谷仅 12 晚，留 3 天暴雪缓冲）。至少提前 1 个月办",
       "verify": true
     },
     {
@@ -1229,12 +1311,12 @@
     },
     {
       "group": "中国出发的朋友",
-      "item": "机票：去程飞东京羽田（HND），回程 2/10 从札幌新千岁（CTS）直飞香港（HKG）返回中国",
+      "item": "机票：1/27 飞东京羽田（HND），2/8 札幌直飞曼谷，2/11 曼谷直飞香港（HKG）返回中国",
       "verify": false
     },
     {
       "group": "中国出发的朋友",
-      "item": "⚠️ 2027 年春节是 2 月 6 日，2/10（大年初五）从新千岁直飞香港仍属春节高峰，机票越早买越好；持中国护照经香港转回内地凭行程单可免签过境 7 天",
+      "item": "⚠️ 2027 春节是 2 月 6 日，2/8 札幌飞曼谷与 2/11 曼谷飞香港均在春节档期，机票越早买越好；持中国护照经香港回内地凭行程单可免签过境 7 天",
       "verify": true
     },
     {
@@ -1250,6 +1332,21 @@
     {
       "group": "中国出发的朋友",
       "item": "会合：约好 1/27 在东京羽田机场/酒店碰头，两人航班号互相发一下",
+      "verify": false
+    },
+    {
+      "group": "证件",
+      "item": "泰国永久免签，出发前免费在线填写 TDAC（泰国电子入境卡）",
+      "verify": true
+    },
+    {
+      "group": "衣物",
+      "item": "曼谷 25–31°C：备 2 套轻便短袖短裤 + 凉拖放箱子顶层，去大皇宫需过膝不露肩、打枪穿运动鞋",
+      "verify": false
+    },
+    {
+      "group": "出行",
+      "item": "泰国上网 eSIM（或日泰多国通用 eSIM）+ 下载 Grab 打车 App",
       "verify": false
     }
   ],
@@ -1314,7 +1411,7 @@
     {
       "key": "tokyo",
       "name": "东京",
-      "nights": "4 晚（D1–D4）",
+      "nights": "3 晚（D2–D4，D1 羽田过夜）",
       "mustSee": [
         "浅草寺 & 雷门",
         "上野公园 & 阿美横丁",
@@ -1322,7 +1419,8 @@
         "明治神宫",
         "涩谷十字路口",
         "东京都厅展望台（免费夜景）",
-        "镰仓大佛 & 镰仓高校前道口"
+        "镰仓大佛 & 镰仓高校前道口",
+        "小网神社（强运洗钱）"
       ],
       "food": [
         {
@@ -1748,7 +1846,10 @@
         "二年坂 · 三年坂",
         "祇园花见小路",
         "岚山竹林 & 渡月桥",
-        "金阁寺"
+        "金阁寺",
+        "叡山电车 & 贵船神社（水占卜）",
+        "晴明神社（2/4 立春）",
+        "御金神社（金鸟居）"
       ],
       "food": [
         {
@@ -2264,7 +2365,7 @@
     {
       "key": "sapporo",
       "name": "札幌",
-      "nights": "4 晚（D11–D14 住宿，D15 返程）",
+      "nights": "2 晚（D11–D12，D13 飞曼谷）",
       "mustSee": [
         "雪祭大通会场（白天 + 夜间点灯）",
         "薄野会场冰雕",
@@ -2464,7 +2565,7 @@
     {
       "key": "otaru",
       "name": "小樽",
-      "nights": "一日游（D13）",
+      "nights": "可选傍晚冲刺（D12）",
       "mustSee": [
         "小樽运河",
         "堺町通 & 音乐盒堂 & 北一硝子",
@@ -2551,6 +2652,155 @@
           ],
           "note": "伴手礼",
           "mapQuery": "Rokkatei Otaru"
+        }
+      ]
+    },
+    {
+      "key": "bangkok",
+      "name": "曼谷",
+      "nights": "3 晚（D13–D15 住宿，D16 返程）",
+      "mustSee": [
+        "暹罗天地 ICONSIAM（室内水上市场 & 夜景）",
+        "四面佛 & CentralWorld 象神 / 爱神",
+        "惠恭王象神庙（深夜香火）",
+        "大皇宫 & 卧佛寺 & 郑王庙",
+        "陆军第二骑兵师靶场实弹打枪",
+        "暹罗百丽宫 & 暹罗广场泰潮扫街",
+        "朱拉隆功美食街 & 正宗泰式按摩"
+      ],
+      "food": [
+        {
+          "name": "Supanniga Eating Room（湄南河畔店）",
+          "rating": 4.5,
+          "reviews": 3200,
+          "dish": "郑王庙河景泰餐（咖喱蟹、冬阴功）",
+          "priceJPY": [
+            3500,
+            6500
+          ],
+          "note": "露台位正对郑王庙日落，建议提前预约",
+          "mapQuery": "Supanniga Eating Room Tha Tien",
+          "tier": "plus"
+        },
+        {
+          "name": "SookSiam 室内水上市场（暹罗天地 G 层）",
+          "rating": 4.6,
+          "reviews": 8500,
+          "dish": "泰式船面、芒果糯米饭、炭烤海鲜",
+          "priceJPY": [
+            800,
+            2000
+          ],
+          "note": "空调房里的平价水上市场，干净凉快，D14 逛暹罗天地一站吃齐",
+          "mapQuery": "SookSiam ICONSIAM Bangkok"
+        },
+        {
+          "name": "Jeh O Chula（朱拉隆功网红妈妈面）",
+          "rating": 4.3,
+          "reviews": 14500,
+          "dish": "冬阴功海鲜妈妈面、脆皮五花肉",
+          "priceJPY": [
+            1200,
+            2500
+          ],
+          "note": "朱拉隆功大学美食街人气王，常排队可线上取号",
+          "mapQuery": "Jeh O Chula Bangkok"
+        },
+        {
+          "name": "建兴酒家 Somboon Seafood（暹罗广场店）",
+          "rating": 4.4,
+          "reviews": 6200,
+          "dish": "招牌黄咖喱炒蟹、蒜蓉大虾",
+          "priceJPY": [
+            2500,
+            5000
+          ],
+          "note": "老牌正宗，认准官方分店防山寨",
+          "mapQuery": "Somboon Seafood Siam Square One"
+        },
+        {
+          "name": "Thipsamai 鬼门炒河粉",
+          "rating": 4.3,
+          "reviews": 18000,
+          "dish": "蛋包炭火泰式炒河粉、现榨橙汁",
+          "priceJPY": [
+            800,
+            1500
+          ],
+          "note": "暹罗天地也有分店，不用专程跑老城排长队",
+          "mapQuery": "Thipsamai ICONSIAM",
+          "closed": [
+            "周二"
+          ]
+        }
+      ],
+      "cafes": [
+        {
+          "category": "breakfast",
+          "name": "安乐园 On Lok Yun（老城古早味早餐）",
+          "rating": 4.5,
+          "reviews": 5400,
+          "dish": "咖椰吐司、溏心蛋、泰式冰奶茶",
+          "priceJPY": [
+            500,
+            1000
+          ],
+          "note": "百年华人茶室，MRT Sam Yot 站步行 3 分钟，D14 去大皇宫前顺路",
+          "mapQuery": "On Lok Yun Bangkok",
+          "opens": "06:00"
+        },
+        {
+          "category": "coffee",
+          "name": "Factory Coffee Bangkok",
+          "rating": 4.6,
+          "reviews": 4100,
+          "dish": "泰国冠军特调冰拿铁",
+          "priceJPY": [
+            600,
+            1200
+          ],
+          "note": "BTS Phaya Thai 站旁，去靶场或暹罗商圈顺路",
+          "mapQuery": "Factory Coffee Bangkok",
+          "opens": "08:00"
+        },
+        {
+          "category": "tea",
+          "name": "ChaTraMue 手标泰茶（暹罗天地 / 百丽宫）",
+          "rating": 4.5,
+          "reviews": 3100,
+          "dish": "现冲泰式奶茶、泰茶霜淇淋",
+          "priceJPY": [
+            250,
+            500
+          ],
+          "note": "建议点少甜（Less Sweet），伴手礼铁罐茶叶也很好买",
+          "mapQuery": "ChaTraMue ICONSIAM"
+        },
+        {
+          "category": "cake",
+          "name": "After You Dessert Café（暹罗百丽宫）",
+          "rating": 4.6,
+          "reviews": 4800,
+          "dish": "芒果糯米饭绵绵冰、蜜糖吐司",
+          "priceJPY": [
+            1000,
+            2000
+          ],
+          "note": "曼谷甜品排队王，2–3 人合点一份正好",
+          "mapQuery": "After You Siam Paragon"
+        },
+        {
+          "category": "afternoon",
+          "name": "The Authors' Lounge（曼谷文华东方）",
+          "rating": 4.7,
+          "reviews": 900,
+          "dish": "百年殖民风河畔下午茶",
+          "priceJPY": [
+            7500,
+            11000
+          ],
+          "note": "湄南河畔传奇地标，需提前预约并注意着装要求",
+          "mapQuery": "The Authors' Lounge Mandarin Oriental Bangkok"
         }
       ]
     }
