@@ -151,7 +151,7 @@ await check('budget totals use JSON categories and free/mixed price ranges are c
   const app = boot();
   const expected = Object.values(data.budget.perPersonJPY).reduce((sum, row) => [sum[0] + row[0], sum[1] + row[1]], [0, 0]);
   assert.deepEqual(plain(app.context.TripApp.budgetTotals()), expected);
-  assert.deepEqual(expected, [160000, 233000]);
+  assert.deepEqual(expected, [168000, 246000]);
   assert.equal(app.context.TripApp.yenRange([0, 0]), '免费');
   assert.equal(app.context.TripApp.yenRange([0, 1000]), '¥0–1,000');
 });
@@ -263,8 +263,8 @@ await check('comfort mode rerenders all pages, D5/D9/D14, calculated budget and 
   assert.match(app.get('page-itinerary').innerHTML, /贵船神社/);
   assert.match(app.get('page-itinerary').innerHTML, /晴明神社/);
   app.click({ day: '13' });
-  assert.match(app.get('page-itinerary').innerHTML, /DAY 14 <span>· 定山溪<\/span>/);
-  assert.match(app.get('page-itinerary').innerHTML, /住宿区域 · 定山溪温泉旅馆/);
+  assert.match(app.get('page-itinerary').innerHTML, /DAY 14 <span>· 旭川 · 美瑛 · 富良野<\/span>/);
+  assert.match(app.get('page-itinerary').innerHTML, /旭山动物园/);
   assert.deepEqual(plain(app.context.TripApp.budgetTotals()), [256000, 392000]);
   assert.match(app.get('page-budget').innerHTML, /¥256,000–392,000/);
   assert.match(app.get('page-budget').innerHTML, /aria-valuemax="392000"/);
@@ -278,7 +278,7 @@ await check('comfort mode rerenders all pages, D5/D9/D14, calculated budget and 
   }
   app.click({ mode: 'budget' });
   assert.doesNotMatch(app.get('page-explore').innerHTML, /class="upgrade-badge"/);
-  assert.deepEqual(plain(app.context.TripApp.budgetTotals()), [160000, 233000]);
+  assert.deepEqual(plain(app.context.TripApp.budgetTotals()), [168000, 246000]);
   assert.match(app.get('page-info').innerHTML, /青旅/);
 });
 
@@ -371,24 +371,24 @@ await check('confirmed reset clears both modes and shared ledger without losing 
   assert.deepEqual(plain(app.context.TripApp.budgetTotals()), [256000, 392000]);
 });
 
-await check('v14 offline cache includes all three datasets and local assets', async () => {
+await check('v15 offline cache includes all three datasets and local assets', async () => {
   const sw = await read('sw.js');
   const sandbox = { self: { registration: { scope: 'https://example.test/japan-trip/' }, addEventListener() {} }, URL };
   vm.runInNewContext(sw + '\nglobalThis.cacheName = CACHE_NAME; globalThis.assets = ASSETS;', sandbox);
-  assert.equal(sandbox.cacheName, 'japan-winter-trip-v14');
+  assert.equal(sandbox.cacheName, 'japan-winter-trip-v15');
   for (const file of ['data.js', 'trip-data.json', 'trip-data-plus.json', 'trip-data-lux.json']) assert.ok(sandbox.assets.includes(`./${file}`));
   for (const asset of sandbox.assets) await access(new URL(asset, root));
 });
 
 await check('all three budgets are calculated; luxury stays, tags and refresh selection are correct', () => {
   const app = boot();
-  for (const [mode, expected] of [['budget', [160000,233000]], ['plus',[256000,392000]], ['lux',[748000,1357000]]]) {
+  for (const [mode, expected] of [['budget', [168000,246000]], ['plus',[256000,392000]], ['lux',[750000,1355000]]]) {
     app.click({mode});
     assert.deepEqual(plain(app.context.TripApp.budgetTotals()), expected);
     assert.match(app.get('page-budget').innerHTML, new RegExp(`aria-valuemax="${expected[1]}"`));
   }
   app.click({day:'4'}); assert.match(app.get('page-itinerary').innerHTML, /住宿区域 · ふふ 河口湖/);
-  app.click({day:'13'}); assert.match(app.get('page-itinerary').innerHTML, /住宿区域 · 奥定山溪温泉 佳松御苑/);
+  app.click({day:'13'}); assert.match(app.get('page-itinerary').innerHTML, /住宿区域 · JR 塔日航酒店札幌/);
   const expectedTags = luxData.cities.flatMap(city=>city.food).filter(food=>food.tier==='lux').length;
   assert.equal((app.get('page-explore').innerHTML.match(/class="lux-badge"/g)||[]).length,expectedTags);
   assert.equal(boot({saved:app.local.get(storageKey)}).context.document.title,'日本冬日手帖 · 豪华版');

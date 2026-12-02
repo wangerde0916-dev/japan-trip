@@ -11,11 +11,11 @@
       "东京 3晚",
       "河口湖 1晚",
       "夜巴 1晚",
-      "京都 2晚",
-      "大阪 2晚",
+      "京都 3晚",
+      "大阪 1晚",
       "札幌 4晚"
     ],
-    "flightsNote": "去程：1/27 入境东京羽田（HND，当晚 T3 过夜）。日本国内段：2/6 大阪关西（KIX）→ 札幌新千岁（CTS）。回程：2/10 札幌新千岁（CTS）直飞香港（HKG，1/27 进 2/10 出共 14 晚，日本 15 天单次签留有 1 天暴雪缓冲；2/10 正值大年初五高峰请尽早锁票；持中国护照经香港回内地凭行程单可免签过境 7 天）。",
+    "flightsNote": "去程：【已购票】1/27 香港（HKG）→ 东京羽田（HND，深夜抵达，当晚 T3 过夜）。日本国内段：【已购票】2/6 大阪伊丹机场（ITM）→ 札幌新千岁（CTS，下午/傍晚飞、晚抵札幌，全服务航司自带免费托运行李）。回程：2/10 札幌新千岁（CTS）直飞香港（HKG，1/27 进 2/10 出共 14 晚，日本 15 天单次签留 1 天缓冲；2/10 正值大年初五高峰尽早锁票；中国护照经香港回内地凭行程单可免签过境 7 天）。",
     "disclaimer": "所有价格为估算区间（日元/人），标记 verify:true 的信息出发前需在官网核实。",
     "ratingsNote": "美食与咖啡评分来自 Google 地图（2026-11-30 复核优化，含闭店排查与公休日核对），营业时间出发前再确认。",
     "currencyRates": {
@@ -32,12 +32,12 @@
       "weekday": "周三",
       "city": "东京羽田",
       "stay": "羽田机场 T3 过夜（不订房，省 1 晚东京酒店）",
-      "theme": "抵达羽田 · 机场过夜休整",
+      "theme": "【已购票】香港飞羽田深夜抵达 · 机场过夜休整",
       "items": [
         {
-          "time": "下午/晚间",
+          "time": "深夜",
           "type": "transport",
-          "title": "抵达羽田机场（HND）T3，与伙伴会合并开通 Suica",
+          "title": "【已购票】香港（HKG）→ 羽田机场（HND）T3 深夜抵达，会合并开通 Suica",
           "note": "iPhone 可直接在钱包里加 Suica；羽田 T3 24 小时开放且治安很好",
           "mapQuery": "Haneda Airport Terminal 3",
           "costJPY": [
@@ -47,22 +47,21 @@
           "verify": false
         },
         {
-          "time": "晚餐",
+          "time": "深夜",
           "type": "food",
-          "title": "羽田 T3 4F 江户小路晚餐 / 24 小时便利店",
-          "titleJa": "江戸小路",
-          "note": "机场内有拉面、吉野家与 24 小时便利店，先吃顿热饭倒时差",
-          "mapQuery": "Edo Koji Haneda Airport",
+          "title": "羽田 T3 24 小时便利店 / 深夜营业拉面补给",
+          "note": "江户小路大部分餐厅 21:00–22:00 打烊，深夜落地在 T3 便利店或 24h 餐饮区简单垫肚子即可",
+          "mapQuery": "Haneda Airport Terminal 3",
           "costJPY": [
-            800,
-            1800
+            500,
+            1500
           ],
           "verify": false
         },
         {
-          "time": "晚上",
+          "time": "过夜",
           "type": "stay",
-          "title": "羽田 T3 过夜（付费淋浴间 或 直连「泉天空の湯」）",
+          "title": "羽田 T3 过夜（2F 付费淋浴间 或 直连「泉天空の湯」）",
           "titleJa": "泉天空の湯 羽田空港",
           "note": "2F/3F 有免费长椅过夜（带眼罩耳塞）；2F 到达层 24h 淋浴间约 ¥1,500/30 分钟；想泡天然温泉过夜可去 T3 二楼直连的泉天空の湯（含深夜费约 ¥8,800）",
           "mapQuery": "Izumi Tenku no Yu Haneda Airport",
@@ -75,7 +74,7 @@
       ],
       "tips": [
         "省下 1/27 当晚东京酒店房费；羽田空调偏凉，羽绒服盖身上 + 带眼罩耳塞",
-        "明早 06:30 乘京急线直通进城，先把箱子免费寄存东京酒店前台再去筑地吃早饭"
+        "明早 07:00 乘京急线直通进城，先把箱子免费寄存东京酒店前台，轻松吃顿早饭再逛浅草寺"
       ],
       "cityKey": "tokyo"
     },
@@ -85,40 +84,27 @@
       "weekday": "周四",
       "city": "东京",
       "stay": "浅草 / 上野",
-      "theme": "筑地 · 小网神社 · 上野秋叶原 · 浅草夜景",
+      "theme": "东东京著名地标：浅草寺 · 晴空塔 · 秋叶原 · 银座 · 东京塔",
       "items": [
         {
           "time": "清晨",
           "type": "transport",
-          "title": "06:30 京急线羽田 T3 → 东京酒店免费存行李",
-          "note": "京急线直通浅草/东银座/新桥/品川约 30–35 分钟，全程公共交通不换乘",
+          "title": "07:00 京急线羽田 T3 → 东京酒店免费存行李 + 轻松早餐",
+          "note": "京急线直通浅草/东银座/新桥/品川约 30–35 分钟，全程公共交通不换乘；放下箱子找家咖啡店吃顿热早饭",
           "mapQuery": "Asakusa Station Tokyo",
           "costJPY": [
-            500,
-            700
-          ],
-          "verify": false
-        },
-        {
-          "time": "早上",
-          "type": "food",
-          "title": "筑地场外市场早餐",
-          "titleJa": "築地場外市場",
-          "note": "7 点前就热闹，吃完早饭步行/地铁顺路去小网神社",
-          "mapQuery": "Tsukiji Outer Market",
-          "costJPY": [
-            1200,
-            2500
+            1000,
+            2000
           ],
           "verify": false
         },
         {
           "time": "上午",
           "type": "sight",
-          "title": "小网神社（东京最强运厄除 & 钱洗招财）",
-          "titleJa": "小網神社",
-          "note": "日本桥人形町，离筑地/东京站很近；在「钱洗辨天」用竹篮圣水洗钱币当钱母，御守很火早去排队少",
-          "mapQuery": "Koami Shrine Tokyo",
+          "title": "浅草寺 & 雷门 + 仲见世通",
+          "titleJa": "浅草寺・雷門",
+          "note": "东京头号名片，上午趁早去人少最出片，顺逛仲见世通小吃",
+          "mapQuery": "Senso-ji Temple Tokyo",
           "costJPY": [
             0,
             1000
@@ -128,68 +114,71 @@
         {
           "time": "上午",
           "type": "sight",
-          "title": "上野公园 & 阿美横丁",
-          "titleJa": "アメ横",
-          "note": "阿美横丁有便宜海鲜丼和小吃",
-          "mapQuery": "Ameyoko Ueno",
+          "title": "东京晴空塔（Tokyo Skytree）打卡",
+          "titleJa": "東京スカイツリー",
+          "note": "从浅草隅田川步道走过去约 15 分钟或坐地铁 1 站，拍晴空塔全景；想登塔可现场或提前购票",
+          "mapQuery": "Tokyo Skytree",
           "costJPY": [
             0,
-            1500
+            2400
+          ],
+          "verify": true
+        },
+        {
+          "time": "下午",
+          "type": "sight",
+          "title": "秋叶原（全球二次元 / 电器圣地）",
+          "titleJa": "秋葉原",
+          "note": "Radio 会馆、Animate、扭蛋与复古游戏店高度集中",
+          "mapQuery": "Akihabara Electric Town Tokyo",
+          "costJPY": [
+            0,
+            2000
           ],
           "verify": false
         },
         {
           "time": "下午",
           "type": "sight",
-          "title": "秋叶原",
-          "titleJa": "秋葉原",
-          "note": "动漫、电器、扭蛋",
-          "mapQuery": "Akihabara",
+          "title": "银座中央通逛街（旗舰店 / 百货 / 甜品）",
+          "titleJa": "銀座",
+          "note": "东京最经典的繁华主街，优衣库全球旗舰店、GINZA SIX、伊东屋文具集中",
+          "mapQuery": "Ginza Six Tokyo",
           "costJPY": [
             0,
-            3000
+            2000
           ],
           "verify": false
         },
         {
           "time": "傍晚",
           "type": "sight",
-          "title": "东京站丸之内 & KITTE 屋顶花园",
-          "note": "免费看东京站全景",
-          "mapQuery": "KITTE Marunouchi garden",
+          "title": "东京塔夜景打卡（芝公园 / 六本木之丘 / 麻布台之丘）",
+          "titleJa": "東京タワー",
+          "note": "芝公园草坪免费近距离拍红白东京塔，或去六本木之丘 Tokyo City View 看东京塔全景夜景",
+          "mapQuery": "Tokyo Tower Shiba Park",
           "costJPY": [
             0,
-            0
+            2200
           ],
-          "verify": false
+          "verify": true
         },
         {
           "time": "晚餐",
           "type": "food",
-          "title": "东京站一番街拉面街",
+          "title": "银座 / 新桥拉面 或 东京站一番街拉面街",
+          "note": "银座「篝」或东京站拉面街选择多，吃饱回酒店办理入住休整",
           "mapQuery": "Tokyo Ramen Street",
           "costJPY": [
-            1000,
-            1500
-          ],
-          "verify": false
-        },
-        {
-          "time": "晚上",
-          "type": "sight",
-          "title": "入住酒店休整 + 浅草寺 & 雷门夜景",
-          "titleJa": "浅草寺",
-          "note": "15:00 后可回酒店办理入住洗漱；晚间浅草寺游客少、灯光极好拍",
-          "mapQuery": "Senso-ji Asakusa",
-          "costJPY": [
-            0,
-            0
+            1200,
+            2200
           ],
           "verify": false
         }
       ],
       "tips": [
-        "东京市内基本坐地铁，可以考虑买 Tokyo Subway Ticket（24/48/72 小时），出发前查价格"
+        "昨晚机场过夜如果犯困，下午 15:00 后可先回酒店办入住冲澡午睡 1 小时，晚上再精神满满看东京塔夜景",
+        "全天浅草→晴空塔→秋叶原→银座→东京塔都在地铁浅草线/日比谷线顺路上，不绕远路"
       ],
       "cityKey": "tokyo"
     },
@@ -199,15 +188,15 @@
       "weekday": "周五",
       "city": "东京",
       "stay": "浅草 / 上野",
-      "theme": "原宿 · 涩谷 · 新宿",
+      "theme": "西东京著名地标：明治神宫 · 原宿表参道 · 涩谷 SHIBUYA SKY · 新宿歌舞伎町",
       "items": [
         {
           "time": "上午",
           "type": "sight",
           "title": "明治神宫",
           "titleJa": "明治神宮",
-          "note": "免费，早上人少",
-          "mapQuery": "Meiji Jingu",
+          "note": "东京市中心最大的森林神社与大鸟居，步行即达原宿",
+          "mapQuery": "Meiji Jingu Tokyo",
           "costJPY": [
             0,
             0
@@ -217,54 +206,60 @@
         {
           "time": "中午",
           "type": "sight",
-          "title": "原宿竹下通 & 表参道",
-          "mapQuery": "Takeshita Street",
+          "title": "原宿 & 表参道（潮流街区与建筑大道）",
+          "titleJa": "原宿・表参道",
+          "note": "里原宿潮牌、Cat Street 与表参道建筑群一路逛到涩谷，顺喝 THE MATCHA TOKYO",
+          "mapQuery": "Omotesando Tokyo",
           "costJPY": [
-            0,
-            1000
+            1000,
+            3000
           ],
-          "verify": false,
-          "note": "原宿/表参道也是日潮旗舰店集中地，看到东京限定或黄金码可先下手"
+          "verify": false
         },
         {
           "time": "下午",
           "type": "sight",
-          "title": "涩谷十字路口 & 八公像",
-          "note": "想上 SHIBUYA SKY 要提前在网上订票（付费）",
-          "mapQuery": "Shibuya Scramble Crossing",
+          "title": "涩谷十字路口 + 忠犬八公像 + SHIBUYA SKY 日落观景台",
+          "titleJa": "渋谷スクランブル交差点 / SHIBUYA SKY",
+          "note": "东京最火高空地标，16:00–16:30 日落场极其抢手，务必提前 4 周在官网抢票",
+          "mapQuery": "SHIBUYA SKY Tokyo",
           "costJPY": [
-            0,
-            2500
+            2200,
+            2700
           ],
           "verify": true
         },
         {
-          "time": "傍晚",
+          "time": "晚上",
           "type": "sight",
-          "title": "东京都厅展望台（免费夜景）",
-          "titleJa": "東京都庁展望室",
-          "note": "免费观景台，天气好能看到富士山剪影；开放时间出发前查",
-          "mapQuery": "Tokyo Metropolitan Government Building observation deck",
+          "title": "新宿歌舞伎町（哥斯拉头 / 3D 大猫 / 东京都厅免费夜景）",
+          "titleJa": "新宿歌舞伎町",
+          "note": "东京经典不夜城地标，顺逛新宿东口 3D 巨猫、哥斯拉大楼与思出横丁",
+          "mapQuery": "Kabukicho Shinjuku Tokyo",
           "costJPY": [
             0,
-            0
+            1000
           ],
-          "verify": true
+          "verify": false
         },
         {
           "time": "晚餐",
           "type": "food",
-          "title": "新宿思出横丁",
+          "title": "新宿思出横丁串烧 或 歌舞伎町拉面/烧肉",
           "titleJa": "思い出横丁",
-          "mapQuery": "Omoide Yokocho",
+          "note": "昭和风情小巷，吃烤串或去新宿吃六歌仙/利久牛舌都很方便",
+          "mapQuery": "Omoide Yokocho Shinjuku",
           "costJPY": [
-            1500,
-            3000
+            1800,
+            3500
           ],
           "verify": false
         }
       ],
-      "tips": [],
+      "tips": [
+        "SHIBUYA SKY 日落时段提前 4 周放票即抢；若阴天也可去免费的东京都厅 45F 展望台",
+        "原宿→表参道→涩谷→新宿全是 JR 山手线相邻站，步行+电车极顺路"
+      ],
       "cityKey": "tokyo"
     },
     {
@@ -324,8 +319,8 @@
         }
       ],
       "tips": [
-        "备选：不想跑远就去筑地场外市场 + 银座 + 台场",
-        "建议今晚在东京酒店用黑猫宅急便把大行李寄到京都酒店（次日达），明天只背 1 晚换洗衣物轻装去河口湖"
+        "今晚务必在酒店前台用黑猫宅急便（ヤマト運輸）把大行李直接寄去京都酒店（约 ¥2,000–2,500/件，后天 2/2 抵京都刚好到），轻装带双肩包去河口湖与坐夜巴",
+        "备选：若对镰仓兴趣一般，当天可替换为东京迪士尼，或皇居 + 台场（独角兽高达 & 彩虹大桥）+ 麻布台 teamLab Borderless"
       ],
       "cityKey": "tokyo"
     },
@@ -635,122 +630,131 @@
       "day": 9,
       "date": "2027-02-04",
       "weekday": "周四",
-      "city": "京都 → 大阪",
-      "stay": "大阪难波一带青旅",
-      "theme": "立春玄学北线：叡山电车 · 贵船神社 · 晴明神社 · 金阁寺",
+      "city": "京都",
+      "stay": "京都",
+      "theme": "立春京都北线：叡山电车 · 贵船神社 · 晴明神社 · 金阁寺 · 河原町",
       "items": [
         {
           "time": "上午",
           "type": "transport",
-          "title": "退房寄行李，出町柳乘「叡山电车 KIRARA 展望列车」→ 贵船口",
-          "titleJa": "叡山電鉄 きらら",
-          "note": "刷 Suica 即可（免额外特急费），提前查 KIRARA 超大玻璃窗班次；贵船口站门口转京都巴士 33 路（5 分钟）直达贵船神社",
-          "mapQuery": "Demachiyanagi Station Eizan Railway",
+          "title": "出町柳买「出町ふたば」豆饼 → 叡山电车 KIRARA 展望列车",
+          "titleJa": "叡山電鉄きらら / 出町ふたば",
+          "note": "京阪电车出町柳站换叡山电车鞍马线，坐全景落地窗列车穿越雪山红叶隧道",
+          "mapQuery": "Demachiyanagi Station Kyoto",
           "costJPY": [
-            700,
-            1100
+            600,
+            1200
           ],
           "verify": true
         },
         {
           "time": "上午",
           "type": "sight",
-          "title": "贵船神社（红灯笼石阶 & 水占卜）",
+          "title": "贵船神社（冬雪红灯笼参道 + 水占卜）",
           "titleJa": "貴船神社",
-          "note": "京都水神与结缘圣地！招牌「水占卜」（¥200）空白签纸放进神水里文字才会浮现（扫码自带中文解签）；顺逛结社与奥宫",
+          "note": "从贵船口站乘接驳巴士约 5 分钟上山；白雪映红灯笼极具氛围，体验灵签浸水显字的「水占卜」",
           "mapQuery": "Kifune Shrine Kyoto",
           "costJPY": [
-            200,
-            500
-          ],
-          "verify": false
-        },
-        {
-          "time": "中午",
-          "type": "sight",
-          "title": "晴明神社（2/4 立春当天 · 晴明井转吉位）",
-          "titleJa": "晴明神社",
-          "note": "祭祀阴阳师安倍晴明；院内晴明井每年立春（2/4）旋转至当年吉位，摸厄除桃去霉运、可求立春/五芒星御守",
-          "mapQuery": "Seimei Shrine Kyoto",
-          "costJPY": [
-            0,
+            400,
             1000
           ],
           "verify": false
         },
         {
+          "time": "中午",
+          "type": "food",
+          "title": "贵船参道午餐（貴船倶楽部 / 暖胃荞麦面或热抹茶）",
+          "titleJa": "貴船倶楽部",
+          "note": "逛完神社在溪边暖屋吃碗热荞麦面或抹茶甜品驱寒",
+          "mapQuery": "Kibune Club Kyoto",
+          "costJPY": [
+            1200,
+            2500
+          ],
+          "verify": false
+        },
+        {
           "time": "下午",
           "type": "sight",
-          "title": "金阁寺",
+          "title": "晴明神社（立春限定：晴明井转动当年吉位）",
+          "titleJa": "晴明神社",
+          "note": "今天正值 2/4 立春！祭祀阴阳师安倍晴明，立春当天神社内的「晴明井」出水口会转向新一年吉方，仪式感拉满",
+          "mapQuery": "Seimei Shrine Kyoto",
+          "costJPY": [
+            0,
+            1500
+          ],
+          "verify": false
+        },
+        {
+          "time": "下午",
+          "type": "sight",
+          "title": "金阁寺（冬日雪金阁）",
           "titleJa": "金閣寺",
-          "note": "如果下雪，雪中金阁是名景",
-          "mapQuery": "Kinkaku-ji",
+          "note": "从晴明神社乘京都市巴士直达约 15 分钟；2 月运气好能遇见屋顶覆雪的「雪金阁」",
+          "mapQuery": "Kinkaku-ji Kyoto",
           "costJPY": [
             500,
             500
           ],
-          "verify": true
+          "verify": false
         },
         {
-          "time": "傍晚",
-          "type": "transport",
-          "title": "回京都取行李，JR / 阪急去大阪入住",
-          "note": "京都→大阪约 30–45 分钟，入住大阪酒店连住 2 晚",
-          "mapQuery": "Osaka Namba Station",
-          "costJPY": [
-            580,
-            1200
-          ],
-          "verify": true
-        },
-        {
-          "time": "晚餐",
+          "time": "晚上",
           "type": "food",
-          "title": "道顿堀夜景 & 大阪烧",
-          "titleJa": "道頓堀 / お好み焼き",
-          "note": "拍格力高招牌，Bonkuraya+ 开到很晚",
-          "mapQuery": "Dotonbori Osaka",
+          "title": "四条河原町 / 先斗町 / 鸭川夜景 & 京都晚餐",
+          "note": "今晚连住京都第 3 晚，不用拎箱子奔波；顺吃寿喜烧、京风拉面或中村藤吉/辻利抹茶甜品",
+          "mapQuery": "Pontocho Alley Kyoto",
           "costJPY": [
             1500,
-            2500
+            3000
           ],
           "verify": false
         }
       ],
       "tips": [
-        "贵船在京都北山里，比市区冷 3–5°C 且易结冰，务必穿防滑鞋、戴手套",
-        "贵船、出町柳、晴明神社、金阁寺都在京都正北一条线上，全程公交+电车不走回头路"
+        "京都连住 3 晚（2/2–2/5），今天跑完京都北线不用拖行李转场，节奏非常舒服",
+        "贵船山区比京都市区冷 3–5°C 且石阶易滑，穿防滑鞋并贴好暖宝宝"
       ],
-      "cityKey": "kyoto",
-      "extraCityKeys": [
-        "osaka"
-      ]
+      "cityKey": "kyoto"
     },
     {
       "day": 10,
       "date": "2027-02-05",
       "weekday": "周五",
-      "city": "大阪",
+      "city": "京都 → 大阪",
       "stay": "大阪难波一带青旅",
-      "theme": "大阪一整天 · 潮牌扫街 · 逛吃",
+      "theme": "京都轻松收尾 · 赴大阪 · 橘子街 & 美国村潮牌 · 道顿堀",
       "items": [
         {
           "time": "上午",
           "type": "sight",
-          "title": "大阪城公园 & 通天阁 / 新世界",
-          "titleJa": "大阪城 / 通天閣",
-          "note": "冬天人相对少，不想逛公园也可睡懒觉后直接从橘子街开始",
-          "mapQuery": "Osaka Castle Park",
+          "title": "京都最后顺路补逛（三十三间堂 / 南禅寺水路阁 或 Kurasu 咖啡）",
+          "titleJa": "三十三間堂 / 南禅寺",
+          "note": "退房后挑 1 个顺路心仪点或慢悠悠喝杯京都站高分精品咖啡，不赶场",
+          "mapQuery": "Sanjusangendo Kyoto",
           "costJPY": [
-            0,
-            1200
+            600,
+            1800
           ],
-          "verify": true
+          "verify": false
+        },
+        {
+          "time": "中午",
+          "type": "transport",
+          "title": "JR 新快速 / 阪急电车 京都 → 大阪（约 30–45 分钟）办入住存包",
+          "note": "全程纯电车直达大阪梅田/难波，先把行李寄存到大阪酒店",
+          "mapQuery": "Namba Station Osaka",
+          "costJPY": [
+            410,
+            600
+          ],
+          "verify": false
         },
         {
           "time": "下午",
           "type": "sight",
-          "title": "南堀江橘子街 & 美国村潮牌扫街",
+          "title": "南堀江橘子街 & 美国村潮牌/中古扫街",
           "titleJa": "オレンジストリート / アメリカ村",
           "note": "Supreme、Human Made、BAPE、Stüssy 及 Kindal / Ragtag / 2nd STREET 中古买手店高度集中，常能捡漏东京断码款；随身带护照办免税",
           "mapQuery": "Orange Street Horie Osaka",
@@ -763,10 +767,10 @@
         {
           "time": "傍晚",
           "type": "sight",
-          "title": "心斋桥 & 梅田 / 道顿堀逛街补货",
-          "titleJa": "心斎橋 / 梅田",
-          "note": "心斋桥 PARCO、大丸或梅田百货买药妆和伴手礼，比在东京开头买少扛 6 天行李",
-          "mapQuery": "Shinsaibashi-suji Shopping Street",
+          "title": "心斋桥 & 道顿堀夜景打卡（格力高跑男）",
+          "titleJa": "心斎橋 / 道頓堀",
+          "note": "心斋桥 PARCO、大丸顺逛；道顿堀运河边拍格力高经典招牌",
+          "mapQuery": "Dotonbori Glico Sign Osaka",
           "costJPY": [
             0,
             2000
@@ -776,10 +780,10 @@
         {
           "time": "晚餐",
           "type": "food",
-          "title": "新世界炸串 或 道顿堀大阪烧",
-          "titleJa": "串かつ / お好み焼き",
-          "note": "道顿堀、法善寺横丁、新世界一带都很热闹",
-          "mapQuery": "Shinsekai Kushikatsu Osaka",
+          "title": "道顿堀大阪烧 / 新世界炸串",
+          "titleJa": "お好み焼き / 串かつ",
+          "note": "法善寺横丁、道顿堀、新世界都很热闹",
+          "mapQuery": "Dotonbori Osaka",
           "costJPY": [
             1500,
             2500
@@ -789,9 +793,12 @@
       ],
       "tips": [
         "逛潮牌和药妆记得带护照原件，满 ¥5,500 大多数买手店与百货可现场免税",
-        "想出城换口味的话，上午也可坐电车 30 分钟去神户吃神户牛、逛北野异人馆，下午回难波逛橘子街"
+        "明天（2/6）下午才从伊丹机场飞札幌，大阪只住 1 晚却能从容玩足 1.5 天"
       ],
-      "cityKey": "osaka"
+      "cityKey": "osaka",
+      "extraCityKeys": [
+        "kyoto"
+      ]
     },
     {
       "day": 11,
@@ -799,70 +806,62 @@
       "weekday": "周六",
       "city": "大阪 → 札幌",
       "stay": "札幌薄野 / 大通一带",
-      "theme": "道顿堀早午餐 · 飞北海道 · 雪祭点灯（大年初一）",
+      "theme": "大阪半日补货 · 伊丹（ITM）飞新千岁 · 晚抵札幌（大年初一）",
       "items": [
         {
           "time": "上午",
           "type": "food",
-          "title": "黑门市场 / 道顿堀章鱼烧",
-          "titleJa": "黒門市場",
-          "mapQuery": "Kuromon Market",
+          "title": "大阪最后半日逛吃：黑门市场 / 梅田百货 / 燃えよ麺助拉面",
+          "titleJa": "黒門市場 / 燃えよ麺助",
+          "note": "退房存行李，顺路在心斋桥/梅田把药妆和伴手礼补齐；大阪名店「燃えよ麺助」周六营业",
+          "mapQuery": "Kuromon Market Osaka",
           "costJPY": [
-            1000,
-            2500
+            1500,
+            3500
           ],
           "verify": false
         },
         {
-          "time": "中午",
-          "type": "transport",
-          "title": "南海线难波 → 关西机场",
-          "mapQuery": "Kansai International Airport",
-          "costJPY": [
-            970,
-            1500
-          ],
-          "verify": true
-        },
-        {
           "time": "下午",
           "type": "transport",
-          "title": "Peach / Jetstar 飞新千岁",
-          "note": "廉航托运行李另收费，提前在网上买行李额度更便宜；冬季注意航班延误",
-          "mapQuery": "New Chitose Airport",
+          "title": "难波 / 梅田直达利木津巴士 → 大阪伊丹机场（ITM，约 25–30 分钟）",
+          "titleJa": "大阪国際空港（伊丹空港）",
+          "note": "从难波（OCAT/难波站前）或梅田（大阪站）坐机场巴士直达航站楼门口最省力；备选：阪急宝冢线→萤池站换大阪单轨（约 30 分钟，¥440）",
+          "mapQuery": "Osaka International Airport Itami",
           "costJPY": [
-            7000,
-            18000
+            440,
+            700
           ],
           "verify": true
         },
         {
           "time": "傍晚",
           "type": "transport",
-          "title": "JR 快速机场线 → 札幌",
-          "mapQuery": "Sapporo Station",
+          "title": "【已购票】大阪伊丹（ITM）→ 札幌新千岁（CTS，晚抵）",
+          "note": "伊丹国内线全服务航司自带免费托运行李；冬季北海道机场易受降雪影响，提前关注起降动态",
+          "mapQuery": "New Chitose Airport",
           "costJPY": [
-            1150,
-            1300
+            12000,
+            26000
           ],
           "verify": true
         },
         {
           "time": "晚上",
-          "type": "sight",
-          "title": "札幌雪祭大通会场夜间点灯",
-          "titleJa": "さっぽろ雪まつり",
-          "note": "2027 年 2/4–2/11；大通会场点灯到 22:00；今天正值大年初一，晚上可约一顿新春大餐",
-          "mapQuery": "Odori Park Sapporo",
+          "type": "transport",
+          "title": "JR 快速机场线 → 札幌办入住（连住 4 晚）+ 大年初一夜宵",
+          "note": "JR 约 40 分钟到札幌站；办完入住去吃热腾腾的味噌拉面或烤肉庆祝大年初一；若 22:30 前到达可顺路看薄野冰雕（开到 23:00），大通会场点灯稳妥安排在明晚 D12",
+          "mapQuery": "Sapporo Station",
           "costJPY": [
-            0,
-            0
+            2500,
+            5000
           ],
-          "verify": false
+          "verify": true
         }
       ],
       "tips": [
-        "雪祭期间札幌住宿很紧张，越早订越好"
+        "札幌 2/6–2/10 连住 4 晚不换酒店，今晚一次性把大箱子摊开住舒坦",
+        "雪祭期间札幌住宿极其抢手，第一时间先锁免费取消房"
       ],
       "cityKey": "osaka",
       "extraCityKeys": [
@@ -874,8 +873,8 @@
       "date": "2027-02-07",
       "weekday": "周日",
       "city": "札幌",
-      "stay": "札幌",
-      "theme": "雪祭三会场",
+      "stay": "札幌薄野 / 大通一带",
+      "theme": "札幌雪祭三会场（白天大雪像 & 夜间点灯）",
       "items": [
         {
           "time": "上午",
@@ -915,9 +914,10 @@
         {
           "time": "晚上",
           "type": "sight",
-          "title": "薄野会场冰雕",
-          "titleJa": "すすきの会場",
-          "mapQuery": "Susukino Sapporo",
+          "title": "大通会场夜间点灯（至 22:00）& 薄野会场冰雕（至 23:00）",
+          "titleJa": "さっぽろ雪まつり 夜間ライトアップ",
+          "note": "2027 年雪祭 2/4–2/11；晚上逛齐大通巨型雪像灯光秀与薄野剔透冰雕，再加一顿札幌特色夜芭菲",
+          "mapQuery": "Odori Park Sapporo",
           "costJPY": [
             0,
             0
@@ -938,7 +938,8 @@
         }
       ],
       "tips": [
-        "地面结冰很滑：鞋要防滑，或在当地便利店买鞋底防滑钉"
+        "地面结冰很滑：鞋要防滑，或在当地便利店买鞋底防滑钉",
+        "若精力充沛，傍晚也可顺带去藻岩山看夜景，或留给明晚/购物时间"
       ],
       "cityKey": "sapporo"
     },
@@ -1012,7 +1013,7 @@
         }
       ],
       "tips": [
-        "2/8 完整玩小樽不赶场，明天去定山溪日归泡汤 + 藻岩山夜景收尾北海道"
+        "2/8 完整玩小樽不赶场；明早（2/9）07:30–08:00 要在札幌站集合跟旭川美瑛富良野一日团，今晚早点回札幌休息"
       ],
       "cityKey": "otaru",
       "extraCityKeys": [
@@ -1023,61 +1024,77 @@
       "day": 14,
       "date": "2027-02-09",
       "weekday": "周二",
-      "city": "定山溪 / 札幌",
+      "city": "旭川 · 美瑛 · 富良野",
       "stay": "札幌薄野 / 大通一带",
-      "theme": "定山溪日归温泉 · 藻岩山夜景",
+      "theme": "北海道冬季一日团：旭山动物园企鹅散步 · 美瑛雪原 · 森林精灵露台",
       "items": [
         {
-          "time": "上午",
+          "time": "早上",
           "type": "transport",
-          "title": "巴士去定山溪温泉（约 1 小时）",
-          "mapQuery": "Jozankei Onsen",
+          "title": "07:30–08:00 札幌站北口集合 · 旭川美瑛富良野一日游大巴团",
+          "note": "冬季去美瑛网红树与森林精灵露台报一日团最省心（Klook / KKday / 携程提前 1–2 个月锁位，大年初四非常抢手）",
+          "mapQuery": "Sapporo Station North Exit",
           "costJPY": [
-            800,
-            2000
+            6500,
+            11000
           ],
           "verify": true
         },
         {
-          "time": "中午",
+          "time": "上午",
           "type": "sight",
-          "title": "定山溪温泉日归泡汤",
-          "titleJa": "日帰り入浴",
-          "note": "很多温泉旅馆提供当日泡汤，不用住宿；也可先在札幌站取号吃根室花まる回转寿司",
-          "mapQuery": "Jozankei Onsen day bath",
+          "title": "旭山动物园（冬季限定「企鹅散步」）",
+          "titleJa": "旭山動物園",
+          "note": "2 月每日开园，企鹅散步通常 11:00 / 14:30 两场；北极熊馆、海豹垂直泳道必看（大部分一日团含门票）",
+          "mapQuery": "Asahiyama Zoo Hokkaido",
           "costJPY": [
-            1000,
-            2000
+            0,
+            1000
           ],
           "verify": true
+        },
+        {
+          "time": "下午",
+          "type": "sight",
+          "title": "美瑛雪原网红树（圣诞树 / 七星之树）& 白须瀑布",
+          "titleJa": "美瑛クリスマスツリーの木 / 白ひげの滝",
+          "note": "一望无际的纯白雪原配孤树与蓝河冰瀑，北海道冬季最具代表性的大片机位",
+          "mapQuery": "Christmas Tree Biei Hokkaido",
+          "costJPY": [
+            0,
+            0
+          ],
+          "verify": false
         },
         {
           "time": "傍晚",
           "type": "sight",
-          "title": "藻岩山缆车看夜景",
-          "titleJa": "藻岩山",
-          "note": "日本「新三大夜景」之一",
-          "mapQuery": "Mt. Moiwa Ropeway",
+          "title": "富良野「森林精灵露台（Ningle Terrace）」雪夜木屋点灯",
+          "titleJa": "ニングルテラス",
+          "note": "新富良野王子酒店旁森林里的手工艺小木屋群，傍晚亮灯后如童话世界",
+          "mapQuery": "Ningle Terrace Furano",
           "costJPY": [
-            2000,
-            2500
+            0,
+            500
           ],
           "verify": true
         },
         {
-          "time": "晚餐",
+          "time": "晚上",
           "type": "food",
-          "title": "札幌味噌拉面 或 根室花まる回转寿司",
-          "mapQuery": "Sapporo Ramen Yokocho",
+          "title": "19:00 左右返抵札幌 → 根室花まる回转寿司 / 奥芝商店汤咖喱（周二营业）",
+          "note": "奥芝商店周一休、今天周二正常营业！也可去吃札幌味噌拉面或成吉思汗烤肉收尾北海道最后一晚",
+          "mapQuery": "Okushiba Shoten Sapporo",
           "costJPY": [
-            1000,
+            1500,
             3000
           ],
           "verify": false
         }
       ],
       "tips": [
-        "备选：白色恋人公园（石屋制果）、北海道大学"
+        "旭川与美瑛比札幌更冷（常达 -10°C 以下），务必贴足脚底/身上暖宝宝，手机备充电宝防低温掉电",
+        "2/9（大年初四）春节 + 雪祭双旺季，一日团务必提前 1–2 个月在网上锁定含动物园门票的行程"
       ],
       "cityKey": "sapporo"
     },
@@ -1092,8 +1109,8 @@
         {
           "time": "上午",
           "type": "food",
-          "title": "札幌站 / 大丸买伴手礼",
-          "note": "白色恋人、六花亭、ROYCE 生巧",
+          "title": "退房 → 札幌站 / 大丸百货买伴手礼（或札幌站吃根室花まる）",
+          "note": "白色恋人、六花亭葡萄干夹心饼、ROYCE 生巧一站买齐",
           "mapQuery": "Daimaru Sapporo",
           "costJPY": [
             2000,
@@ -1104,8 +1121,8 @@
         {
           "time": "中午",
           "type": "transport",
-          "title": "JR 去新千岁机场 → 直飞香港（HKG）",
-          "note": "新千岁机场本身很好逛（拉面道场、ROYCE 巧克力工厂）；搭乘 2/10 札幌新千岁（CTS）直飞香港（HKG）航班返程",
+          "title": "JR 快速机场线 → 新千岁机场 → 直飞香港（HKG）",
+          "note": "新千岁机场极好逛（拉面道场、ROYCE 巧克力工厂、北海道牛乳冰淇淋）；搭乘 2/10 札幌新千岁（CTS）直飞香港（HKG）航班返程",
           "mapQuery": "New Chitose Airport",
           "costJPY": [
             1150,
@@ -1131,16 +1148,16 @@
         45000,
         60000
       ],
-      "交通（不含国际机票）": [
-        42000,
-        62000
+      "交通（不含国际机票，含伊丹→新千岁）": [
+        44000,
+        65000
       ],
-      "门票 & 体验": [
-        12000,
-        22000
+      "门票 & 体验（含旭川美瑛富良野一日团）": [
+        18000,
+        32000
       ]
     },
-    "note": "合计约 ¥160,000–233,000/人（不含去程飞东京与回程札幌直飞香港机票；1/27 羽田过夜 + 2/1 夜巴省下 2 晚日本酒店，雪祭期间札幌住宿会明显变贵）。"
+    "note": "合计约 ¥168,000–246,000/人（不含 1/27 香港→羽田与 2/10 札幌→香港国际机票；1/27 羽田过夜 + 2/1 夜巴省下 2 晚酒店，札幌连住 4 晚不换房，含 2/9 旭川美瑛富良野一日团）。"
   },
   "checklist": [
     {
@@ -1160,7 +1177,7 @@
     },
     {
       "group": "预订",
-      "item": "国际机票（去程 1/27 东京羽田 HND，回程 2/10 札幌新千岁 CTS 直飞香港 HKG）",
+      "item": "国际机票：【已购】1/27 香港→东京羽田（HND）深夜抵；【待购】2/10 札幌新千岁（CTS）直飞香港（HKG）",
       "verify": false
     },
     {
@@ -1170,8 +1187,13 @@
     },
     {
       "group": "预订",
-      "item": "KIX → CTS 廉航（含托运行李）",
+      "item": "【已购票】2/6 大阪伊丹机场（ITM）→ 札幌新千岁（CTS，晚抵，自带免费托运行李）",
       "verify": false
+    },
+    {
+      "group": "预订",
+      "item": "2/9（大年初四）旭川动物园 + 美瑛 + 富良野森林精灵露台一日游大巴团（提前 1–2 个月锁位）",
+      "verify": true
     },
     {
       "group": "预订",
@@ -1220,7 +1242,7 @@
     },
     {
       "group": "中国出发的朋友",
-      "item": "机票：1/27 飞东京羽田（HND），2/10 札幌新千岁（CTS）直飞香港（HKG）返回中国",
+      "item": "机票：【已购】1/27 香港→羽田（HND）、2/6 大阪伊丹→新千岁；【待购】2/10 札幌新千岁（CTS）直飞香港（HKG）",
       "verify": false
     },
     {
@@ -1305,16 +1327,15 @@
     {
       "key": "tokyo",
       "name": "东京",
-      "nights": "3 晚（D2–D4，D1 羽田过夜）",
+      "nights": "3 晚（D2–D4 住宿；D1 羽田机场过夜）",
       "mustSee": [
-        "浅草寺 & 雷门",
-        "上野公园 & 阿美横丁",
-        "秋叶原",
-        "明治神宫",
-        "涩谷十字路口",
-        "东京都厅展望台（免费夜景）",
-        "镰仓大佛 & 镰仓高校前道口",
-        "小网神社（强运洗钱）"
+        "浅草寺 & 雷门 & 东京晴空塔",
+        "东京塔夜景（芝公园 / 六本木 / 麻布台）",
+        "秋叶原 & 银座中央通",
+        "明治神宫 & 原宿表参道",
+        "涩谷十字路口 & SHIBUYA SKY 日落",
+        "新宿歌舞伎町（哥斯拉 / 3D 大猫 / 思出横丁）",
+        "镰仓大佛 & 镰仓高校前（《灌篮高手》道口）"
       ],
       "food": [
         {
@@ -1565,7 +1586,7 @@
     {
       "key": "kawaguchiko",
       "name": "河口湖",
-      "nights": "1 晚（D5）",
+      "nights": "1 晚（D5 住宿；D6 晚夜巴赴京都）",
       "mustSee": [
         "新仓山浅间公园（五重塔 + 富士山）",
         "河口湖大石公园",
@@ -1682,7 +1703,7 @@
     {
       "key": "kyoto",
       "name": "京都",
-      "nights": "2 晚（D7–D8，含 D6 夜巴赴京都）",
+      "nights": "3 晚（D7–D9 住宿）",
       "mustSee": [
         "伏见稻荷大社（早上 8 点前）",
         "清水寺",
@@ -2021,7 +2042,7 @@
     {
       "key": "osaka",
       "name": "大阪",
-      "nights": "2 晚（D9–D10）",
+      "nights": "1 晚（D10 住宿）",
       "mustSee": [
         "道顿堀格力高招牌",
         "黑门市场",
@@ -2215,14 +2236,14 @@
     {
       "key": "sapporo",
       "name": "札幌",
-      "nights": "4 晚（D11–D14 住宿，D15 飞香港）",
+      "nights": "4 晚（D11–D14 连住，含旭川美瑛富良野一日团，D15 飞香港）",
       "mustSee": [
-        "雪祭大通会场（白天 + 夜间点灯）",
-        "薄野会场冰雕",
-        "つどーむ会场雪滑梯",
-        "二条市场",
-        "藻岩山夜景",
-        "定山溪温泉"
+        "札幌雪祭大通会场（白天大雪像 & 夜间点灯）",
+        "薄野会场冰雕 & つどーむ雪滑梯",
+        "二条市场海鲜丼 & 札幌电视塔",
+        "旭山动物园企鹅散步（D14 一日团）",
+        "美瑛雪原网红树 & 白须瀑布（D14 一日团）",
+        "富良野森林精灵露台雪夜点灯（D14 一日团）"
       ],
       "food": [
         {
