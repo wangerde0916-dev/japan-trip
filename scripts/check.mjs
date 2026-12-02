@@ -258,7 +258,7 @@ await check('comfort mode rerenders all pages, D5/D9/D14, calculated budget and 
   const app = boot();
   app.click({ mode: 'plus' });
   app.click({ day: '4' });
-  assert.match(app.get('page-itinerary').innerHTML, /住宿区域 · 河口湖湖景温泉旅馆/);
+  assert.match(app.get('page-itinerary').innerHTML, /住宿区域 · 富士河口湖大桥东横 INN/);
   app.click({ day: '8' });
   assert.match(app.get('page-itinerary').innerHTML, /贵船神社/);
   assert.match(app.get('page-itinerary').innerHTML, /晴明神社/);
@@ -371,11 +371,11 @@ await check('confirmed reset clears both modes and shared ledger without losing 
   assert.deepEqual(plain(app.context.TripApp.budgetTotals()), [256000, 392000]);
 });
 
-await check('v15 offline cache includes all three datasets and local assets', async () => {
+await check('v16 offline cache includes all three datasets and local assets', async () => {
   const sw = await read('sw.js');
   const sandbox = { self: { registration: { scope: 'https://example.test/japan-trip/' }, addEventListener() {} }, URL };
   vm.runInNewContext(sw + '\nglobalThis.cacheName = CACHE_NAME; globalThis.assets = ASSETS;', sandbox);
-  assert.equal(sandbox.cacheName, 'japan-winter-trip-v15');
+  assert.equal(sandbox.cacheName, 'japan-winter-trip-v16');
   for (const file of ['data.js', 'trip-data.json', 'trip-data-plus.json', 'trip-data-lux.json']) assert.ok(sandbox.assets.includes(`./${file}`));
   for (const asset of sandbox.assets) await access(new URL(asset, root));
 });
@@ -460,7 +460,7 @@ await check('new currency defaults come from data; saved USD rate survives; CNY 
   assert.equal(app.saved().rate,150); assert.equal(app.saved().cnyRate,25);
   assert.equal(app.get('field-payer').value,'小王');
   assert.equal(app.get('field-note').value,'保留草稿');
-  assert.match(app.get('page-itinerary').innerHTML,/≈ CN¥0–40/); // D1 transport 0–1000 / 25.
+  assert.match(app.get('page-itinerary').innerHTML,/≈ CN¥60–100/); // D1 transport 1500–2500 / 25.
   assert.match(app.get('page-budget').innerHTML,/≈ CN¥10,240–15,680/);
   assert.match(app.get('page-explore').innerHTML,/≈ CN¥24–48/); // Cafe Tomorrow 600–1200 / 25.
   for (const mode of ['budget','plus','lux']) {
