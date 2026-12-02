@@ -83,7 +83,7 @@
           && Number.isFinite(expense.amount) && expense.amount > 0 && expense.amount <= 1e9
           && typeof expense.category === 'string'
           && (Object.values(DATASETS).some(data => Object.hasOwn(data.budget.perPersonJPY, expense.category)) || knownCategoryFamilies.has(categoryFamily(expense.category)))
-          && (Object.values(DATASETS).some(data => data.days.some(day => day.date === expense.date)) || expense.date === '2027-01-26')
+          && (Object.values(DATASETS).some(data => data.days.some(day => day.date === expense.date)) || ['2027-01-26', '2027-02-11', '2027-02-12'].includes(expense.date))
           && typeof expense.note === 'string');
       }
       return defaults;
